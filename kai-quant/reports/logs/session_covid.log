@@ -1,0 +1,48 @@
+*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***
+# Session-Bericht S-647a3e573f
+
+> PAPER ONLY – simulierte Ergebnisse auf historischen Daten, keine Gewinnprognose.
+
+- Status: **EXPIRED** 
+- Zeitraum (UTC): 2020-02-14 14:30:00+00:00 → Deadline 2020-03-15 14:30:00+00:00 (letzter Bar 2020-03-16 13:30:00+00:00)
+- Startkapital: CHF 300.00 · Endkapital: CHF 297.27 · P&L: CHF -2.73 (realisiert -2.73, unrealisiert +0.00)
+- Kosten: Kommission 0.56 · FX 0.11 · Spread/Slippage 0.19 · Total CHF 0.86
+- FX-Annahme USDCHF 0.8 (konstant, keine Marktdaten)
+- Max. Drawdown: -0.91 %
+- Benchmark Buy-and-hold SPY: CHF -86.01 (-28.67 %)
+- Trades: 2 · Signale gesamt: 40 · abgelehnt/kein Signal: 17
+- Offene Positionen: keine
+- Datenlücken: 0
+
+## Trades
+
+| Zeit (UTC) | Symbol | Seite | Menge | Preis USD | Kosten CHF | P&L CHF | Notiz |
+|---|---|---|---|---|---|---|---|
+| 2020-02-14 14:30:00+00:00 | IWM | BUY | 1.4072 | 166.11 | 0.43 | - | Signal momentum LONG |
+| 2020-02-18 14:30:00+00:00 | IWM | SELL | 1.4072 | 164.28 | 0.43 | -2.73 | Stopp ausgelöst |
+
+## Abgelehnte Signale / kein Signal
+
+- 2020-02-14 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Max. offene Positionen (1) erreicht
+- 2020-02-18 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 112.67)
+- 2020-02-19 14:30:00+00:00 IWM HOLD → REJECTED: Regime BULL/NORMAL: momentum gewählt (OOS-Sharpe vor Stichtag 0.13); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-19 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-20 14:30:00+00:00 IWM HOLD → REJECTED: Regime BULL/NORMAL: momentum gewählt (OOS-Sharpe vor Stichtag 0.13); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-20 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-21 14:30:00+00:00 IWM HOLD → REJECTED: Regime BULL/NORMAL: momentum gewählt (OOS-Sharpe vor Stichtag 0.13); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-21 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-24 14:30:00+00:00 IWM HOLD → REJECTED: Regime BULL/NORMAL: momentum gewählt (OOS-Sharpe vor Stichtag 0.13); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-24 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-25 14:30:00+00:00 IWM HOLD → REJECTED: Regime BULL/NORMAL: momentum gewählt (OOS-Sharpe vor Stichtag 0.13); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-25 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-26 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-02-27 14:30:00+00:00 SPY HOLD → REJECTED: Regime BULL/NORMAL: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-03-03 14:30:00+00:00 SPY BUY → REJECTED: Regime BULL/HIGH: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-03-05 14:30:00+00:00 SPY BUY → REJECTED: Regime BULL/HIGH: trend_sma gewählt (OOS-Sharpe vor Stichtag 0.53); Positionsgrösse 0 nach Risiko-/Cashprüfung (Rest-Verlustbudget CHF 0.27, verfügbar CHF 297.27)
+- 2020-03-13 13:30:00+00:00 IWM NO_SIGNAL → NO_TRADE: Regime BEAR/HIGH: Regime BEAR – keine Long-Einstiege (Close 110.19 vs SMA200 152.87, SMA200-Steigung 20T -0.13%, Vol20 59.7% (Stand 2020-03-12))
+
+## Datenquellen
+
+- SPY: QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/spy.zip
+- IWM: QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/iwm.zip
+

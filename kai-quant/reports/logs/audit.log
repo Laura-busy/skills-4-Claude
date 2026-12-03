@@ -1,0 +1,12 @@
+*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***
+{
+  "packages_checked": 47,
+  "packages_with_known_vulns": {},
+  "repos_with_new_release": [],
+  "repos_unreachable": []
+}
+Bericht: /home/user/skills-4-Claude/kai-quant/reports/repo_audit_2026-12-03.json
+
+real	0m13.127s
+user	0m2.577s
+sys	0m0.408s

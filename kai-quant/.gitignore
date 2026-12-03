@@ -1,0 +1,11 @@
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-*
+KILL_SWITCH
+reports/sessions/
+data/user/
+.env
+.pytest_cache/

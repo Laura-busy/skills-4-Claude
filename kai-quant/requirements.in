@@ -1,0 +1,7 @@
+# Direkte Abhängigkeiten (geprüft, siehe REPO_AUDIT.md). Installation nur über requirements.lock (Hashes).
+backtesting==0.6.6
+exchange_calendars==4.13.4
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+pytest==9.2.0

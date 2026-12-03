@@ -1,0 +1,30 @@
+*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***
+# Session-Bericht S-be491bc7be
+
+> PAPER ONLY – simulierte Ergebnisse auf historischen Daten, keine Gewinnprognose.
+
+- Status: **EXPIRED** 
+- Zeitraum (UTC): 2013-10-07 13:30:00+00:00 → Deadline 2013-10-09 13:30:00+00:00 (letzter Bar 2013-10-09 13:30:00+00:00)
+- Startkapital: CHF 300.00 · Endkapital: CHF 297.27 · P&L: CHF -2.73 (realisiert -2.73, unrealisiert +0.00)
+- Kosten: Kommission 0.56 · FX 0.11 · Spread/Slippage 0.19 · Total CHF 0.86
+- FX-Annahme USDCHF 0.8 (konstant, keine Marktdaten)
+- Max. Drawdown: -1.11 %
+- Benchmark Buy-and-hold SPY: CHF -3.98 (-1.33 %)
+- Trades: 2 · Signale gesamt: 2 · abgelehnt/kein Signal: 0
+- Offene Positionen: keine
+- Datenlücken: 0
+
+## Trades
+
+| Zeit (UTC) | Symbol | Seite | Menge | Preis USD | Kosten CHF | P&L CHF | Notiz |
+|---|---|---|---|---|---|---|---|
+| 2013-10-07 13:30:00+00:00 | SPY | BUY | 1.3954 | 167.51 | 0.43 | - | Signal trend_sma LONG |
+| 2013-10-08 18:08:00+00:00 | SPY | SELL | 1.3954 | 165.67 | 0.43 | -2.73 | Stopp ausgelöst |
+
+## Abgelehnte Signale / kein Signal
+
+
+## Datenquellen
+
+- SPY: QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/spy.zip
+

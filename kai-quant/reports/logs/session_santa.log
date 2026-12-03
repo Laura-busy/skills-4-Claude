@@ -1,0 +1,30 @@
+*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***
+# Session-Bericht S-dc03938d1f
+
+> PAPER ONLY – simulierte Ergebnisse auf historischen Daten, keine Gewinnprognose.
+
+- Status: **EXPIRED** 
+- Zeitraum (UTC): 2019-12-20 14:30:00+00:00 → Deadline 2019-12-27 14:30:00+00:00 (letzter Bar 2019-12-27 14:30:00+00:00)
+- Startkapital: CHF 300.00 · Endkapital: CHF 300.50 · P&L: CHF +0.50 (realisiert +0.50, unrealisiert +0.00)
+- Kosten: Kommission 0.56 · FX 0.11 · Spread/Slippage 0.19 · Total CHF 0.86
+- FX-Annahme USDCHF 0.8 (konstant, keine Marktdaten)
+- Max. Drawdown: -0.18 %
+- Benchmark Buy-and-hold SPY: CHF +1.10 (+0.36 %)
+- Trades: 2 · Signale gesamt: 4 · abgelehnt/kein Signal: 0
+- Offene Positionen: keine
+- Datenlücken: 0
+
+## Trades
+
+| Zeit (UTC) | Symbol | Seite | Menge | Preis USD | Kosten CHF | P&L CHF | Notiz |
+|---|---|---|---|---|---|---|---|
+| 2019-12-24 14:30:00+00:00 | SPY | BUY | 0.7428 | 314.66 | 0.43 | - | Signal santa_claus LONG |
+| 2019-12-27 14:30:00+00:00 | SPY | SELL | 0.7428 | 316.64 | 0.43 | +0.50 | Glattstellung zum ersten Kurs bei Sessionende |
+
+## Abgelehnte Signale / kein Signal
+
+
+## Datenquellen
+
+- SPY: QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/spy.zip
+

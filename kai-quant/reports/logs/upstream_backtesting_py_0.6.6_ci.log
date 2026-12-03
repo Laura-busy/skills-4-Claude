@@ -1,0 +1,1004 @@
+test_absolute_size_order_warns_on_insufficient_margin (backtesting.test._test.TestBacktest.test_absolute_size_order_warns_on_insufficient_margin) ... ok
+test_assertions (backtesting.test._test.TestBacktest.test_assertions) ... ok
+test_broker_params (backtesting.test._test.TestBacktest.test_broker_params) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_check_adjusted_price_when_placing_order (backtesting.test._test.TestBacktest.test_check_adjusted_price_when_placing_order) ... ok
+test_close_orders_from_last_strategy_iteration (backtesting.test._test.TestBacktest.test_close_orders_from_last_strategy_iteration) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_commissions (backtesting.test._test.TestBacktest.test_commissions) ... ok
+test_compute_drawdown (backtesting.test._test.TestBacktest.test_compute_drawdown) ... ok
+test_compute_stats (backtesting.test._test.TestBacktest.test_compute_stats) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_compute_stats_bordercase (backtesting.test._test.TestBacktest.test_compute_stats_bordercase) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_data_extra_columns (backtesting.test._test.TestBacktest.test_data_extra_columns) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_data_invalid (backtesting.test._test.TestBacktest.test_data_invalid) ... ok
+test_data_missing_columns (backtesting.test._test.TestBacktest.test_data_missing_columns) ... ok
+test_data_nan_columns (backtesting.test._test.TestBacktest.test_data_nan_columns) ... ok
+test_dont_overwrite_data (backtesting.test._test.TestBacktest.test_dont_overwrite_data) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_position_close_portion (backtesting.test._test.TestBacktest.test_position_close_portion) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_run (backtesting.test._test.TestBacktest.test_run) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_run_invalid_param (backtesting.test._test.TestBacktest.test_run_invalid_param) ... ok
+test_run_speed (backtesting.test._test.TestBacktest.test_run_speed) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_spread_commission (backtesting.test._test.TestBacktest.test_spread_commission) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_stop_price_between_sl_tp (backtesting.test._test.TestBacktest.test_stop_price_between_sl_tp) ... ok
+test_strategy_abstract (backtesting.test._test.TestBacktest.test_strategy_abstract) ... ok
+test_strategy_str (backtesting.test._test.TestBacktest.test_strategy_str) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_trade_enter_hit_sl_on_same_day (backtesting.test._test.TestBacktest.test_trade_enter_hit_sl_on_same_day) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_backtest_run_docstring_contains_stats_keys (backtesting.test._test.TestDocs.test_backtest_run_docstring_contains_stats_keys) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_examples (backtesting.test._test.TestDocs.test_examples) ... Classification accuracy:  0.4210960032962505
+ok
+test_readme_contains_stats_keys (backtesting.test._test.TestDocs.test_readme_contains_stats_keys) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_FractionalBacktest (backtesting.test._test.TestLib.test_FractionalBacktest) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_MultiBacktest (backtesting.test._test.TestLib.test_MultiBacktest) ... /usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+fork 0.4868886689999954
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+spawn 3.4980132119999894
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+forkserver 3.22974640700005
+ok
+test_MultiBacktest_handles_mixed_no_trade_results (backtesting.test._test.TestLib.test_MultiBacktest_handles_mixed_no_trade_results) ... /usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_SignalStrategy (backtesting.test._test.TestLib.test_SignalStrategy) ... ok
+test_TrailingStrategy (backtesting.test._test.TestLib.test_TrailingStrategy) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_barssince (backtesting.test._test.TestLib.test_barssince) ... ok
+test_compute_stats (backtesting.test._test.TestLib.test_compute_stats) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_cross (backtesting.test._test.TestLib.test_cross) ... ok
+test_crossover (backtesting.test._test.TestLib.test_crossover) ... ok
+test_plot_heatmaps (backtesting.test._test.TestLib.test_plot_heatmaps) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_quantile (backtesting.test._test.TestLib.test_quantile) ... ok
+test_random_ohlc_data (backtesting.test._test.TestLib.test_random_ohlc_data) ... ok
+test_resample_apply (backtesting.test._test.TestLib.test_resample_apply) ... ok
+test_max_tries (backtesting.test._test.TestOptimize.test_max_tries) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/backtesting.py:1630: Pandas4Warning: The inplace keyword in Series.sort_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  heatmap.sort_index(inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/backtesting.py:1630: Pandas4Warning: The inplace keyword in Series.sort_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  heatmap.sort_index(inplace=True)
+ok
+test_method_sambo (backtesting.test._test.TestOptimize.test_method_sambo) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/backtesting.py:1630: Pandas4Warning: The inplace keyword in Series.sort_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  heatmap.sort_index(inplace=True)
+ok
+test_optimize (backtesting.test._test.TestOptimize.test_optimize) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_optimize_invalid_param (backtesting.test._test.TestOptimize.test_optimize_invalid_param) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_optimize_no_trades (backtesting.test._test.TestOptimize.test_optimize_no_trades) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_optimize_speed (backtesting.test._test.TestOptimize.test_optimize_speed) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+0.0638986980000027
+ok
+test_file_size (backtesting.test._test.TestPlot.test_file_size) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_hide_legend (backtesting.test._test.TestPlot.test_hide_legend) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_indicator_color (backtesting.test._test.TestPlot.test_indicator_color) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_indicator_name (backtesting.test._test.TestPlot.test_indicator_name) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_indicator_scatter (backtesting.test._test.TestPlot.test_indicator_scatter) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_params (backtesting.test._test.TestPlot.test_params) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_plotting.py:183: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  trades.drop(columns=['_abs_size', '_weighted_ret'], inplace=True)
+ok
+test_plot_before_run (backtesting.test._test.TestPlot.test_plot_before_run) ... ok
+test_preview (backtesting.test._test.TestPlot.test_preview) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_range_axis (backtesting.test._test.TestPlot.test_range_axis) ... ok
+test_resample (backtesting.test._test.TestPlot.test_resample) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_resample_trades_vectorized (backtesting.test._test.TestPlot.test_resample_trades_vectorized)
+Vectorized trade resampling produces correct weighted returns and bar indices. ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_plotting.py:183: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  trades.drop(columns=['_abs_size', '_weighted_ret'], inplace=True)
+ok
+test_resolutions (backtesting.test._test.TestPlot.test_resolutions) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_wellknown (backtesting.test._test.TestPlot.test_wellknown) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_cancel_orders (backtesting.test._test.TestRegressions.test_cancel_orders) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_gh_521 (backtesting.test._test.TestRegressions.test_gh_521) ... ok
+test_optimize_datetime_index_with_timezone (backtesting.test._test.TestRegressions.test_optimize_datetime_index_with_timezone) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_util.py:340: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.set_index(SharedMemoryManager._DF_INDEX_COL, drop=True, inplace=True)
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_sl_always_before_tp (backtesting.test._test.TestRegressions.test_sl_always_before_tp) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_sl_tp_values_in_trades_df (backtesting.test._test.TestRegressions.test_sl_tp_values_in_trades_df) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_sl_value_in_trades_df_when_gapped_through (backtesting.test._test.TestRegressions.test_sl_value_in_trades_df_when_gapped_through) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_stats_annualized (backtesting.test._test.TestRegressions.test_stats_annualized) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_stop_entry_and_tp_in_same_bar (backtesting.test._test.TestRegressions.test_stop_entry_and_tp_in_same_bar) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_trade_on_close_closes_trades_on_close (backtesting.test._test.TestRegressions.test_trade_on_close_closes_trades_on_close) ... ok
+test_trades_dates_match_prices (backtesting.test._test.TestRegressions.test_trades_dates_match_prices) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_autoclose_trades_on_finish (backtesting.test._test.TestStrategy.test_autoclose_trades_on_finish) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_broker_exclusive_orders (backtesting.test._test.TestStrategy.test_broker_exclusive_orders) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_broker_hedging (backtesting.test._test.TestStrategy.test_broker_hedging) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_close_trade_leaves_needsize_0 (backtesting.test._test.TestStrategy.test_close_trade_leaves_needsize_0) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_order_tag (backtesting.test._test.TestStrategy.test_order_tag) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_position (backtesting.test._test.TestStrategy.test_position) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_stop_limit_order_price_is_stop_price (backtesting.test._test.TestStrategy.test_stop_limit_order_price_is_stop_price) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_trade_multiple_close (backtesting.test._test.TestStrategy.test_trade_multiple_close) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_as_str (backtesting.test._test.TestUtil.test_as_str) ... ok
+test_indicators_picklable (backtesting.test._test.TestUtil.test_indicators_picklable) ... /usr/local/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=1555) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+/home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_pandas_accessors (backtesting.test._test.TestUtil.test_pandas_accessors) ... /home/user/audit/bt/backtesting/_stats.py:125: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  have_weekends = index.dayofweek.to_series().between(5, 6).mean() > 2 / 7 * .6
+ok
+test_patch (backtesting.test._test.TestUtil.test_patch) ... ok
+
+----------------------------------------------------------------------
+Ran 80 tests in 65.408s
+
+OK
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-7q648zik', '/mp-xinm1wgz', '/mp-d_tzelkc', '/mp-7t942i35', '/mp-0848abg8'}
+  warnings.warn(

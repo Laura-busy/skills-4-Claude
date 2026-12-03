@@ -1,0 +1,22 @@
+*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***
+EEM  trend_sma       HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+EEM  momentum        HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+EEM  mean_reversion  HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+EEM  breakout        HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+EEM  santa_claus     HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+IWM  trend_sma       HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+IWM  momentum        HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+IWM  mean_reversion  HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+IWM  breakout        HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+IWM  santa_claus     HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+QQQ  trend_sma       HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+QQQ  momentum        HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+QQQ  mean_reversion  HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+QQQ  breakout        HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+QQQ  santa_claus     HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+SPY  trend_sma       HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+SPY  momentum        HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+SPY  mean_reversion  HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+SPY  breakout        HOLD      LONG   Stand 2021-03-31 -> gültig für 2021-04-01
+SPY  santa_claus     HOLD      FLAT   Stand 2021-03-31 -> gültig für 2021-04-01
+Hinweis: Datenstand der Offline-Daten endet 2021-03-31 – historische Signale, keine aktuellen.

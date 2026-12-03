@@ -1,0 +1,40 @@
+*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***
+{
+  "EEM": {
+    "status": "WARN",
+    "issues": [
+      "Schwere Anomalie am 2003-04-11 (Lücke 87 Sessions / Sprung 899%); verwendet ab 2003-04-11",
+      "1 fehlende Handelstage ggü. NYSE-Kalender (z. B. 2003-08-15)"
+    ],
+    "first": "2003-04-11",
+    "last": "2021-03-31",
+    "bars": 4523,
+    "source": "QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/eem.zip"
+  },
+  "IWM": {
+    "status": "OK",
+    "issues": [],
+    "first": "2000-05-26",
+    "last": "2021-03-31",
+    "bars": 5244,
+    "source": "QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/iwm.zip"
+  },
+  "QQQ": {
+    "status": "OK",
+    "issues": [
+      "Schwere Anomalie am 2011-03-23 (Lücke 1589 Sessions / Sprung 48%); verwendet ab 2011-03-23"
+    ],
+    "first": "2011-03-23",
+    "last": "2021-03-31",
+    "bars": 2523,
+    "source": "QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/qqq.zip"
+  },
+  "SPY": {
+    "status": "OK",
+    "issues": [],
+    "first": "1998-01-02",
+    "last": "2021-03-31",
+    "bars": 5849,
+    "source": "QuantConnect/Lean@bbcf0cbc6459 Data/equity/usa/daily/spy.zip"
+  }
+}

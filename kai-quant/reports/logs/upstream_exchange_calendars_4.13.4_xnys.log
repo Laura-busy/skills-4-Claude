@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/user/audit/xc
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 145 items
+
+tests/test_xnys_calendar.py ............................................ [ 30%]
+........................................................................ [ 80%]
+.............................                                            [100%]
+
+============================= slowest 15 durations =============================
+0.68s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_prev_next_open_close
+0.56s setup    tests/test_xnys_calendar.py::TestXNYSCalendar::test_special_weekmasks
+0.54s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_prev_next_minute[both]
+0.52s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_prev_next_minute[left]
+0.48s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_prev_next_minute[right]
+0.43s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_prev_next_minute[neither]
+0.29s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_minutes[right]
+0.27s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_start_end
+0.26s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_minutes[neither]
+0.26s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_minutes[both]
+0.21s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_is_open_at_time[right]
+0.20s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_minutes[left]
+0.19s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_bound_min
+0.18s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_is_open_at_time[neither]
+0.17s call     tests/test_xnys_calendar.py::TestXNYSCalendar::test_is_open_at_time[left]
+============================= 145 passed in 7.92s ==============================
