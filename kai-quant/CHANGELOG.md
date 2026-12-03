@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 – 2026-12-03
+
+### Neu
+- `TEST_STRATEGY.md`: Testpyramide, Coverage-Ziele je Modul, Lücken, nächste Schritte.
+- `tests/test_coverage_gaps.py` (29 Tests): alle Sicherheitsprüfungen in `config.py`, `ibkr_guard.py` und
+  `market_calendar.py` jetzt zu 100 % abgedeckt; Risk Gate 98 %. Gesamt-Branch-Coverage 82 % → 85 %.
+- 142 automatisierte Tests (+29). Kein Produktionscode geändert, alle neuen Tests liefen ohne Fehlerbehebung grün.
+
 ## 0.2.0 – 2026-12-03
 
 ### Neu

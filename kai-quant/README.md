@@ -134,7 +134,7 @@ Roundtrip (Kauf + Verkauf) bei CHF 187 Orderwert: **CHF 0.86 (0.46 %)**, bei CHF
 ```
 kai_quant/        Anwendung (Daten, Strategien, Validierung, Risk Gate, Session, Bericht, Audit)
 app/dashboard.py  Streamlit-Dashboard
-tests/            113 automatisierte Tests
+tests/            142 automatisierte Tests (Teststrategie: TEST_STRATEGY.md)
 data/lean_sample/ reale historische Daten + Herkunft + SHA256
 data/financedatabase/ ETF-Stammdaten (FinanceDatabase, MIT) + Herkunft + SHA256
 reports/          Validierungsergebnisse, Audit, Testlogs
