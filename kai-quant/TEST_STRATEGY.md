@@ -1,6 +1,6 @@
 # Teststrategie KAI QUANT
 
-Stand 2026-12-03, Version 0.2.1. Gemessen mit `coverage` (Branch-Coverage). Das Werkzeug war nur temporär im
+Stand 2026-12-03, Version 0.3.0 (Gesamt-Branch-Coverage 85 %, Broker-Module 77–90 %, `ibkr_guard` 100 %). Gemessen mit `coverage` (Branch-Coverage). Das Werkzeug war nur temporär im
 Scratch-Verzeichnis installiert und ist nicht Teil des Lockfiles. Log: `reports/logs/coverage.log`.
 
 ## 1. Grundsätze
@@ -23,7 +23,7 @@ Scratch-Verzeichnis installiert und ist nicht Teil des Lockfiles. Log: `reports/
 | Integration (Session-Engine + SQLite-Ledger + reale LEAN-Daten, Validierung) | ≈ 30 % | `test_session_risk`, `test_strategies_validation`, `test_etf_meta` | ≈ 25 s |
 | End-to-End (Dashboard über Streamlit AppTest; `start.sh --test` aus sauberer Kopie) | ≈ 10 % | `test_dashboard`, `start.sh` | ≈ 10 s |
 
-Insgesamt 142 Tests: test_session_risk 35, test_coverage_gaps 29, test_strategies_validation 18, test_safety_research 17,
+Insgesamt 196 Tests (Stand 0.3.0): test_broker 53, test_session_risk 35, test_coverage_gaps 29, test_strategies_validation 18, test_safety_research 17,
 test_data 16, test_dashboard 15, test_etf_meta 12.
 
 ## 3. Abdeckung je Bereich und Lücken

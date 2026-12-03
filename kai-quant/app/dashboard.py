@@ -315,7 +315,12 @@ elif page == "Journal & Performance":
         if not j.empty:
             j["Zeit (Zürich)"] = j["sim_time"].map(lambda x: zurich(x) if x else "")
         st.dataframe(j, width="stretch", hide_index=True)
-        st.caption(f"Status: {row['status']} · Positionen: {state.get('positions')}")
+        broker = state.get("broker", "SIM (historische Simulation)")
+        if broker == "IBKR-PAPER":
+            st.warning("IBKR-PAPER-Session: Orders gingen an das Paper-Konto (virtuelles Geld). Schutzstopps liegen "
+                       "beim Broker. Not-Aus wirkt beim nächsten Zyklus von `ibkr-paper`.")
+        st.caption(f"Broker: {broker} · Status: {row['status']} · Grund: {state.get('halt_reason') or '–'} · "
+                   f"Positionen: {state.get('positions')}")
 
 # ------------------------------------------------------------------------------------------
 elif page == "Risiko & Kosten":
@@ -344,7 +349,7 @@ elif page == "Risiko & Kosten":
     st.table(pd.DataFrame([
         {"Posten": "KAI QUANT Software, Python-Pakete", "Kosten": "CHF 0 (Open Source)"},
         {"Posten": "Historische LEAN-Beispieldaten", "Kosten": "CHF 0 (im Repository enthalten)"},
-        {"Posten": "IBKR-Konto / Paper Trading", "Kosten": "nicht genutzt – erst nach Freigabe"},
+        {"Posten": "IBKR Paper-Konto (TWS/Gateway lokal)", "Kosten": "CHF 0 – Adapter: ibkr-check / ibkr-paper (siehe IBKR_PAPER.md)"},
         {"Posten": "Echtzeit-Marktdaten", "Kosten": "nicht genutzt – kostenpflichtig, nur nach Freigabe"},
         {"Posten": "KI-API (Claude)", "Kosten": "nicht genutzt – verbrauchsabhängig, nur nach Freigabe"},
         {"Posten": "Hosting", "Kosten": "lokal: CHF 0"}]))

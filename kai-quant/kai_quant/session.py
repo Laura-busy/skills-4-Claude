@@ -21,9 +21,10 @@ from . import config as C
 from . import market_calendar as mc
 from . import regime as rg
 from . import signals as sg
+from .broker.base import OrderIntent, OrderStatus
+from .broker.sim import SimBroker
 from .data.quality import bar_is_valid
 from .db import DB
-from .fees import execution_price, order_costs
 from .risk import AccountSnapshot, check_buy, check_sell
 
 
@@ -72,6 +73,7 @@ class SessionEngine:
         self.kill_switch = kill_switch
         self.validated = validated or {}       # {symbol: {strategy: [(test_end, sharpe), ...]}}
         self.fault_hook: Callable[[int], None] | None = None   # nur für Tests (Absturzsimulation)
+        self.broker = SimBroker(cfg.fees, cfg.usdchf)          # Historische Replays: immer lokale Simulation
         self.s = state or {
             "status": "CREATED", "settled_cash": cfg.capital_chf, "unsettled": [], "positions": {},
             "fees_paid": 0.0, "commission_chf": 0.0, "fx_fees_chf": 0.0, "spread_slip_chf": 0.0,
@@ -176,29 +178,32 @@ class SessionEngine:
             self.db.log(self.sid, bar.ts, "WARN", "DUPLICATE_ORDER_BLOCKED", {"coid": coid})
             return False
         fx = self.cfg.usdchf
-        px = execution_price(ref_price, side, self.cfg.fees)
-        cb = order_costs(qty, ref_price, side, self.cfg.fees, fx)
-        comm_chf = cb.commission_usd * fx
+        upd = self.broker.submit(OrderIntent(coid, bar.symbol, side, qty, ref_price, reason))
+        if upd.status != OrderStatus.FILLED:          # Simulation füllt immer; alles andere ist ein Fehler
+            raise RuntimeError(f"Simulations-Broker meldet {upd.status} für {coid}")
+        f = upd.fills[0]
+        px = f.price_usd
+        comm_chf = f.commission_usd * fx
         realized = None
         if side == "BUY":
-            cash = -(qty * px * fx + comm_chf + cb.fx_fee_chf)
+            cash = -(qty * px * fx + comm_chf + f.fx_fee_chf)
             self.s["settled_cash"] += cash
             self.s["positions"][bar.symbol] = {
                 "qty": qty, "avg_px": px, "entry_ts": str(bar.ts),
                 "stop": ref_price * (1 - self.cfg.stop_loss_pct), "entry_cost_chf": -cash}
         else:
             pos = self.s["positions"].pop(bar.symbol)
-            cash = qty * px * fx - comm_chf - cb.fx_fee_chf
+            cash = qty * px * fx - comm_chf - f.fx_fee_chf
             realized = cash - pos["entry_cost_chf"]
             self.s["realized_pnl"] += realized
             self.s["unsettled"].append([cash, str(mc.next_session(session_day).date())])  # T+1
-        self.s["fees_paid"] += comm_chf + cb.fx_fee_chf + cb.spread_slippage_usd * fx
+        self.s["fees_paid"] += comm_chf + f.fx_fee_chf + f.spread_slip_usd * fx
         self.s["commission_chf"] += comm_chf
-        self.s["fx_fees_chf"] += cb.fx_fee_chf
-        self.s["spread_slip_chf"] += cb.spread_slippage_usd * fx
+        self.s["fx_fees_chf"] += f.fx_fee_chf
+        self.s["spread_slip_chf"] += f.spread_slip_usd * fx
         self.db.insert_fill(client_order_id=coid, session_id=self.sid, sim_time=str(bar.ts), symbol=bar.symbol,
-                            side=side, qty=qty, price_usd=px, commission_usd=cb.commission_usd,
-                            fx_fee_chf=cb.fx_fee_chf, spread_slip_chf=cb.spread_slippage_usd * fx,
+                            side=side, qty=qty, price_usd=px, commission_usd=f.commission_usd,
+                            fx_fee_chf=f.fx_fee_chf, spread_slip_chf=f.spread_slip_usd * fx,
                             cash_effect_chf=cash, realized_pnl_chf=realized, note=note or reason)
         self.db.set_order_status(coid, "FILLED")
         self.db.log(self.sid, bar.ts, "INFO", f"FILL_{side}", {"symbol": bar.symbol, "qty": qty, "price_usd": px,

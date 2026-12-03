@@ -24,7 +24,8 @@ PINNED_REPOS = {
     "gerrymanoim/exchange_calendars": {"tag": "4.13.4", "sha": "eb6e13dbd430ab3dfc9770d19a419defa99b626f", "status": "INTEGRATED"},
     "QuantConnect/Lean": {"tag": None, "sha": "bbcf0cbc645931a276c63f0833f48812c1e2e738", "status": "DATA_ONLY"},
     "QuantConnect/Lean.Brokerages.InteractiveBrokers": {"tag": None, "sha": "dd2e240b29b100b544129fd9dbc8d54d0c761019", "status": "NOT_INTEGRATED"},
-    "ib-api-reloaded/ib_async": {"tag": "v3.0.0", "sha": "519102de05b6180d19baecbefa8bd317c53bccb5", "status": "NOT_INTEGRATED"},
+    "ib-api-reloaded/ib_async": {"tag": "v2.1.0", "sha": "ab629f34c1823ea4c1542f32f07377208a86bdfd", "status": "INTEGRATED_OPTIONAL"},
+    "ib-api-reloaded/eventkit": {"tag": "v2.1.0", "sha": "df0b9e443dece789ce82f13be239a49f21784880", "status": "INTEGRATED_OPTIONAL"},
     "polakowo/vectorbt": {"tag": "v1.2.2", "sha": "16eae937db92ce990db544af5ac9434b1b1f4226", "status": "REJECTED_REDUNDANT"},
     "freqtrade/freqtrade": {"tag": "2026.11", "sha": "5defb92b6064de80c19c197f7d7668015118f4ba", "status": "NOT_INTEGRATED"},
     "alpacahq/alpaca-py": {"tag": "v0.45.0", "sha": "c42add7c0a7026e2ead3ed64e76f4def2b99fda4", "status": "NOT_INTEGRATED"},
@@ -101,10 +102,16 @@ def run(check_all_lock: bool = True) -> dict:
         report["repos"][repo] = {"pinned": pin, "remote": refs, "new_release_available": changed}
     pins = read_lock()
     names = pins if check_all_lock else {k: pins[k] for k in ("backtesting", "exchange-calendars", "streamlit") if k in pins}
-    for name, ver in sorted(names.items()):
+    items = sorted(names.items())
+    if check_all_lock:                                   # optionales IBKR-Lock: zusätzliche/abweichende Pins
+        for k, v in sorted(read_lock(PROJECT_ROOT / "requirements-ibkr.lock").items()):
+            if pins.get(k) != v:
+                items.append((k, v))
+    for name, ver in items:
+        key = name if report["packages"].get(name, {}).get("pinned") in (None, ver) else f"{name}=={ver} (ibkr)"
         pinned = _pypi(name, ver)
         latest = _pypi(name)
-        report["packages"][name] = {"pinned": ver, "latest": latest.get("version"),
+        report["packages"][key] = {"pinned": ver, "latest": latest.get("version"),
                                     "latest_uploaded": latest.get("uploaded"),
                                     "vulnerabilities_in_pinned": pinned.get("vulnerabilities"),
                                     "error": pinned.get("error") or latest.get("error")}

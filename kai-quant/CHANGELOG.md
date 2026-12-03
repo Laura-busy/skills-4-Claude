@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.3.0 – 2026-12-03 (IBKR-Paper, nach Nutzerfreigabe)
+
+### Neu
+- Broker-Schnittstelle `kai_quant/broker/`: `SimBroker` (aus der Session-Engine herausgelöst, Ergebnisse unverändert)
+  und `IBKRPaperBroker` (nur Paper-Konto, fail-closed). `BrokerSession` führt Paper-Sessions zyklisch gegen den
+  Broker: Heartbeat, Abgleich von Orders und Bestand, Schutzstopp beim Broker, Not-Aus, Zeit- und Verlustlimit.
+- Befehle `ibkr-check` (nur lesen) und `ibkr-paper`, Start mit `./start.sh --ibkr …` bzw. `start.bat --ibkr …`.
+  Einstellungen in der lokalen `.env` (nur `KAI_IBKR_*`, keine Passwörter). Anleitung `IBKR_PAPER.md`.
+- `requirements-ibkr.lock` (ib_async 2.1.0, aeventkit 2.1.0, nest-asyncio 1.6.0; Hashes; pip-audit 0 Funde).
+  ib_async 2.2.0 und 3.0.0 (vom 02.12.2026) bleiben in Quarantäne.
+- 54 neue Tests (Adapter gegen nachgebauten IB-Client, Broker-Session, CLI, Strukturtest „jede Order prüft zuerst Paper“).
+  Insgesamt 196.
+
+### Behoben (während Entwicklung)
+- Teilausgeführte Order, deren Rest storniert wurde (z. B. DAY-Rest am Tagesende), galt als dauerhaft offen. Die Session
+  hätte danach keine Orders mehr gesendet und keinen Schutzstopp gesetzt. Jetzt gilt sie als abgeschlossen, und die
+  ausgeführte Menge wird gebucht und geschützt (`test_partial_fill_books_only_filled_qty_and_protects_it`).
+
+### Geändert
+- `test_no_live_order_paths_in_code`: Orderversand ist **nur** im Paper-Adapter erlaubt, an genau einer Stelle. Ein neuer
+  AST-Test belegt, dass jeder Weg dorthin zuerst die Paper-Prüfung aufruft. Begründung: ausdrückliche Freigabe
+  „Papierkonto steht bereit“. Grundlage: spec/IBKR.md, optionaler Paper-Adapter mit Freigabe.
+- Dashboard: Kostenübersicht und Journal zeigen den Broker (SIM oder IBKR-PAPER) und den Haltegrund.
+
+### Nicht verifiziert
+- Lauf gegen ein echtes TWS bzw. IB Gateway (aus der Build-Umgebung nicht erreichbar). Erster echter Test: `ibkr-check`.
+- Upstream-Tests von ib_async: nicht ausgeführt, weil die Build-Umgebung das Ausführen heruntergeladenen Codes blockiert.
+
 ## 0.2.1 – 2026-12-03
 
 ### Neu

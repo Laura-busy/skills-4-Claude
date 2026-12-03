@@ -55,16 +55,29 @@
     },
     "ib-api-reloaded/ib_async": {
       "pinned": {
-        "tag": "v3.0.0",
-        "sha": "519102de05b6180d19baecbefa8bd317c53bccb5",
-        "status": "NOT_INTEGRATED"
+        "tag": "v2.1.0",
+        "sha": "ab629f34c1823ea4c1542f32f07377208a86bdfd",
+        "status": "INTEGRATED_OPTIONAL"
       },
       "remote": {
         "head": "3c2bfa4937d6e582949b8cda4d3d3f0f7e574869",
         "latest_tag": "v3.0.0",
         "latest_tag_sha": "519102de05b6180d19baecbefa8bd317c53bccb5"
       },
-      "new_release_available": false
+      "new_release_available": true
+    },
+    "ib-api-reloaded/eventkit": {
+      "pinned": {
+        "tag": "v2.1.0",
+        "sha": "df0b9e443dece789ce82f13be239a49f21784880",
+        "status": "INTEGRATED_OPTIONAL"
+      },
+      "remote": {
+        "head": "c407f6c8f059ff0b425e39f89385f2d10100c24e",
+        "latest_tag": "v3.0.1",
+        "latest_tag_sha": "34b7bc571b6c69a1d6519c80ed772dafcbde845b"
+      },
+      "new_release_available": true
     },
     "polakowo/vectorbt": {
       "pinned": {
@@ -242,7 +255,7 @@
         "status": "QUARANTINE"
       },
       "remote": {
-        "head": "5580ea21d34dc87f7688c5c79d6c1f9298a9701f",
+        "head": "20f6b9c6f501edaeefed4ed644aa2093cc5363af",
         "latest_tag": "v0.3.0",
         "latest_tag_sha": "706f9f754cb7fc5cbc90c95371b17dcfa4509333"
       },
@@ -624,13 +637,44 @@
       "latest_uploaded": "2026-09-04T10:35:40",
       "vulnerabilities_in_pinned": [],
       "error": null
+    },
+    "aeventkit": {
+      "pinned": "2.1.0",
+      "latest": "3.0.1",
+      "latest_uploaded": "2026-10-19T13:05:07",
+      "vulnerabilities_in_pinned": [],
+      "error": null
+    },
+    "ib-async": {
+      "pinned": "2.1.0",
+      "latest": "3.0.0",
+      "latest_uploaded": "2026-12-02T17:34:27",
+      "vulnerabilities_in_pinned": [],
+      "error": null
+    },
+    "nest-asyncio": {
+      "pinned": "1.6.0",
+      "latest": "1.6.0",
+      "latest_uploaded": "2024-01-21T14:25:17",
+      "vulnerabilities_in_pinned": [],
+      "error": null
+    },
+    "tzdata==2025.3 (ibkr)": {
+      "pinned": "2025.3",
+      "latest": "2026.6",
+      "latest_uploaded": "2026-10-28T09:57:07",
+      "vulnerabilities_in_pinned": [],
+      "error": null
     }
   },
   "policy": "Keine automatischen Upgrades. Neue Versionen erst nach separatem Branch, Tests und Nutzerfreigabe (UPDATE.md).",
   "summary": {
-    "packages_checked": 48,
+    "packages_checked": 52,
     "packages_with_known_vulns": {},
-    "repos_with_new_release": [],
+    "repos_with_new_release": [
+      "ib-api-reloaded/ib_async",
+      "ib-api-reloaded/eventkit"
+    ],
     "repos_unreachable": []
   }
 }

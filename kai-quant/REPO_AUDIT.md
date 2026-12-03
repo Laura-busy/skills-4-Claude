@@ -23,7 +23,9 @@ Stars wurden nicht als Nutzungsnachweis verwendet.
 | pandas 3.1.2 / numpy 2.5.5 | PyPI | BSD-3 | indirekt über 100 Projekttests | ✅ INTEGRIERT | Basisbibliotheken |
 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | `bbcf0cbc645931a276c63f0833f48812c1e2e738` (2026-12-02), Apache-2.0 | Apache-2.0 | **nicht ausführbar**: Build benötigt .NET-SDK bzw. Docker-Image `quantconnect/lean`. Beide Quellen (builds.dotnet.microsoft.com, Docker Hub) sind in der Umgebung blockiert (HTTP 403) | ⚠️ **NUR DATEN** | Upstream-CI (`gh-actions.yml`) läuft auf einem self-hosted Runner mit Docker-Image; Ergebnis für diesen SHA nicht abrufbar (UNVERIFIED). Als zentrale Engine **nicht integriert** (Gate nicht bestanden: keine lokale Ausführung möglich). Genutzt werden nur die im Repo enthaltenen **historischen Beispieldaten** (siehe `data/lean_sample/PROVENANCE.md`). |
 | [QuantConnect/Lean.Brokerages.InteractiveBrokers](https://github.com/QuantConnect/Lean.Brokerages.InteractiveBrokers) | HEAD `dd2e240b29b100b544129fd9dbc8d54d0c761019` | Apache-2.0 | nicht ausführbar (benötigt LEAN + .NET + IB Gateway) | ❌ NICHT INTEGRIERT | Abhängig von LEAN; Broker-Adapter ist im MVP ohnehin verboten. |
-| [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | `v3.0.0` = `519102de…` (PyPI 2026-12-02) | BSD-2 | nicht installiert | ❌ NICHT INTEGRIERT | Kandidat für einen späteren, separat freizugebenden IBKR-Paper-Adapter. Release ist 1 Tag alt → Quarantäne bis Bewährung. |
+| [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | `v2.1.0` = `ab629f34…` (PyPI 2025-12-08) | BSD-2 (LICENSE geprüft) | Upstream-Tests **nicht ausgeführt**: Ausführen heruntergeladenen Codes wurde in der Build-Umgebung blockiert. Eigene 53 Tests gegen einen Nachbau der genutzten API (`tests/fake_ib.py`). Echter Test: `ibkr-check` auf Ihrem Rechner | ✅ **INTEGRIERT (optional)** nach Nutzerfreigabe 03.12.2026 | Nur in `requirements-ibkr.lock` (Hashes, pip-audit 0 Funde), wird erst mit `./start.sh --ibkr` installiert und nur in `broker/ibkr_paper.py` geladen. Abhängigkeiten `aeventkit 2.1.0` (BSD-2, `df0b9e44…`) und `nest-asyncio 1.6.0` (BSD). Verlangt `tzdata<2026` → im IBKR-Lock `tzdata 2025.3` statt `2026.6` (keine Regeländerung für New York/Zürich). **v2.2.0 und v3.0.0 (beide 02.12.2026) in Quarantäne** gemäss UPDATE.md. |
+| [ibapi (PyPI)](https://pypi.org/project/ibapi/) | `9.81.1.post1` (2020) | proprietär (IB API License) | – | ❌ ABGELEHNT | Inoffizieller, veralteter PyPI-Upload. Die offizielle TWS-API ist nur über die IBKR-Webseite erhältlich (Build-Umgebung: 403). |
+| [erdewit/ib_insync](https://github.com/erdewit/ib_insync) | `0.9.86` (2023) | BSD | – | ❌ ABGELEHNT (nicht gewartet) | Wird seit 2024 nicht mehr gepflegt. ib_async ist die gepflegte Fortführung. |
 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | `v1.2.2` (PyPI 2026-11-28) | **Commons Clause** + Apache-2.0 (kein Recht zum Verkauf) | nicht installiert | ❌ ABGELEHNT (redundant) | REPOSITORIES.md: nicht redundant zu backtesting.py installieren; kein nachgewiesener Zusatznutzen. |
 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | `2026.11` = `5defb92b…` | GPL-3.0 | nicht installiert | ❌ NICHT INTEGRIERT | Nur für Krypto vorgesehen; BTC/ETH-Daten offline nicht vorhanden. Separates Projekt empfohlen. |
 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | `v0.45.0` = `c42add7c…` | Apache-2.0 | nicht installiert | ❌ NICHT INTEGRIERT | Verfügbarkeit für Schweizer Wohnsitz unbestätigt; API-Schlüssel nötig; IBKR ist Primärbroker. |
@@ -60,11 +62,13 @@ Commits/Releases geprüft. Quarantäne bedeutet: nicht installiert, kein Code ü
 
 * **Offizielle IBKR-Seiten** (Gebühren, Marktdaten, Free Trial, API-Doku) waren aus der Build-Umgebung **nicht
   erreichbar** (Proxy 403). Alle Tarife im Code sind als **ANNAHMEN** aus `spec/IBKR.md` markiert.
-* Architekturentscheid: IBKR bleibt Primärbroker. Der MVP enthält nur `ibkr_guard.py` (fail-closed
-  Paper-Prüfung, 12 Tests), **keinen** Order-Adapter.
-* Voraussetzungen für einen späteren Paper-Adapter (separate Freigabe): IBKR-Konto mit Paper-Zugang (laut
-  Recherche ggf. finanziertes Konto nötig), IB Gateway lokal auf 127.0.0.1:4002, Paket `ib_async` durch
-  dasselbe Gate, Tests für Reconnect, Heartbeat, Orderstatus und Brokerabgleich.
+* Architekturentscheid: IBKR bleibt Primärbroker.
+* **0.3.0 (Nutzerfreigabe „Papierkonto steht bereit“, 03.12.2026):** Paper-Adapter `broker/ibkr_paper.py` mit
+  `ib_async 2.1.0`. Fail-closed vor und nach dem Verbinden und vor jeder Order. Harte Schranken (USD 500 pro Order,
+  ganze Stück, nur Limit- und Stopp-Orders, nur freigegebene Symbole). Heartbeat, Abgleich von Orders und Bestand,
+  Duplikatschutz über `orderRef`. Anleitung: `IBKR_PAPER.md`.
+* Nicht verifiziert: Verhalten gegen ein **echtes** TWS bzw. IB Gateway (aus der Build-Umgebung nicht erreichbar),
+  Marktdatenberechtigung für `reqHistoricalData`, Fractional-Orders über die API (deshalb gesperrt).
 
 ## LEAN als zentrale Engine – Entscheid
 
@@ -78,5 +82,5 @@ eingesetzt. Die Strategie- und Risikologik ist engine-unabhängig. Der Weg zu LE
 
 `python -m kai_quant audit` (Code: `kai_quant/repo_audit.py`) prüft alle obigen Repos (HEAD und neuester Tag
 vs. gepinnt) und alle 48 Lock-Pakete (neueste Version, bekannte Schwachstellen der gepinnten Version).
-Letzter Lauf: `reports/repo_audit_2026-12-03.json`, Exit 0. Ergebnis: 48 Pakete geprüft (inkl. `colorama`, nur Windows), 22 Repos, **0 bekannte
+Letzter Lauf: `reports/repo_audit_2026-12-03.json`, Exit 0. Ergebnis: 52 Pakete geprüft (Basis-Lock 48 inkl. `colorama` nur Windows, plus IBKR-Lock: `ib-async`, `aeventkit`, `nest-asyncio`, `tzdata 2025.3`), 24 Repos; neue Releases bei ib_async/eventkit gemeldet (Quarantäne, kein Upgrade), **0 bekannte
 Schwachstellen**, keine neuen Releases ggü. Pin, alle Repos erreichbar.

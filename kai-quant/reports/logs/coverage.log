@@ -1,29 +1,35 @@
-Name                            Stmts   Miss Branch BrPart  Cover   Missing
----------------------------------------------------------------------------
-app/dashboard.py                  316     59     90     14    80%   47-48, 71-74, 102->exit, 167, 178-180, 183, 236-237, 257, 259-262, 273->276, 290-318, 376-377, 383-386, 407-414, 417->exit, 422->426, 429-430
-kai_quant/__init__.py               0      0      0      0   100%
-kai_quant/__main__.py              52     52     26      0     0%   11-72
-kai_quant/config.py                76      0     22      0   100%
-kai_quant/data/__init__.py          1      0      0      0   100%
-kai_quant/data/csv_adapter.py      26      1      6      1    94%   33
-kai_quant/data/etf_meta.py         62      2     20      2    95%   67, 86
-kai_quant/data/lean.py             69      2     16      3    94%   57, 94, 100->104
-kai_quant/data/provenance.py       24      1      2      1    92%   32
-kai_quant/data/quality.py          83      2     34      5    94%   38, 60->62, 66->68, 73->75, 85
-kai_quant/db.py                    59      2      2      1    95%   75, 103
-kai_quant/fees.py                  47      2     10      2    93%   17, 61
-kai_quant/ibkr_guard.py            44      0     26      0   100%
-kai_quant/indicators.py            24      4      0      0    83%   13, 30-32
-kai_quant/market_calendar.py       27      0      4      0   100%
-kai_quant/pipeline.py             100     24     10      1    74%   54-56, 66, 70-89, 93-99, 106-107
-kai_quant/regime.py                37      2     14      2    92%   27, 36
-kai_quant/repo_audit.py            71     55     16      1    20%   50-65, 69-77, 83-90, 94-115, 119-125, 129
-kai_quant/report.py                48      0      8      1    98%   24->32
-kai_quant/research.py              68      3     12      3    92%   38, 61, 63
-kai_quant/risk.py                  83      1     40      2    98%   72->78, 92
-kai_quant/session.py              321     16    114     18    92%   100, 127, 145-146, 157, 176-177, 229, 234-235, 248, 255, 260-262, 267, 286->294, 294->301, 296->300, 356->363, 378->380, 381->383, 388->391
-kai_quant/signals.py               44      2      6      2    92%   54, 61
-kai_quant/strategies.py            82      5     22      2    93%   36-37, 97-98, 131
-kai_quant/validation.py           172     14     28      3    90%   122, 180, 210, 222-242
----------------------------------------------------------------------------
-TOTAL                            1936    249    528     64    85%
+Name                             Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------
+app/dashboard.py                   319     62     92     14    79%   47-48, 71-74, 102->exit, 167, 178-180, 183, 236-237, 257, 259-262, 273->276, 290-322, 381-382, 388-391, 412-419, 422->exit, 427->431, 434-435
+kai_quant/__init__.py                0      0      0      0   100%
+kai_quant/__main__.py               60     36     28      2    30%   44-82, 86
+kai_quant/broker/__init__.py         0      0      0      0   100%
+kai_quant/broker/base.py            56      3      6      3    90%   46, 48, 50
+kai_quant/broker/ibkr_paper.py     210     25     66     14    84%   72-77, 101-102, 113->exit, 121, 127, 151, 184, 215, 230, 237, 244-246, 251, 253->252, 259, 262->261, 267, 270-275, 281
+kai_quant/broker/sim.py             42      8      6      1    77%   19, 38, 41, 47-49, 55, 58
+kai_quant/broker_session.py        326     35    134     22    87%   60, 70, 73, 112-115, 143->145, 170, 186, 192-195, 207, 210-211, 216-218, 220, 222-223, 226, 238, 246->248, 263->265, 269->275, 329->320, 334-335, 346-348, 363-366, 370->372, 383, 388-389, 401
+kai_quant/config.py                 76      0     22      0   100%
+kai_quant/data/__init__.py           1      0      0      0   100%
+kai_quant/data/csv_adapter.py       26      1      6      1    94%   33
+kai_quant/data/etf_meta.py          62      2     20      2    95%   67, 86
+kai_quant/data/lean.py              69      2     16      3    94%   57, 94, 100->104
+kai_quant/data/provenance.py        24      1      2      1    92%   32
+kai_quant/data/quality.py           83      2     34      5    94%   38, 60->62, 66->68, 73->75, 85
+kai_quant/db.py                     59      1      2      1    97%   75
+kai_quant/fees.py                   47      2     10      2    93%   17, 61
+kai_quant/ibkr_cli.py               95     15     20      4    83%   62-63, 74-79, 84-85, 100, 113-116
+kai_quant/ibkr_guard.py             44      0     26      0   100%
+kai_quant/indicators.py             24      4      0      0    83%   13, 30-32
+kai_quant/market_calendar.py        27      0      4      0   100%
+kai_quant/pipeline.py              100     24     10      1    74%   54-56, 66, 70-89, 93-99, 106-107
+kai_quant/regime.py                 37      2     14      2    92%   27, 36
+kai_quant/repo_audit.py             77     61     22      1    17%   51-66, 70-78, 84-91, 95-122, 126-132, 136
+kai_quant/report.py                 48      0      8      1    98%   24->32
+kai_quant/research.py               68      3     12      3    92%   38, 61, 63
+kai_quant/risk.py                   83      1     40      2    98%   72->78, 92
+kai_quant/session.py               326     17    116     19    91%   102, 129, 147-148, 159, 178-179, 183, 234, 239-240, 253, 260, 265-267, 272, 291->299, 299->306, 301->305, 361->368, 383->385, 386->388, 393->396
+kai_quant/signals.py                44      2      6      2    92%   54, 61
+kai_quant/strategies.py             82      5     22      2    93%   36-37, 97-98, 131
+kai_quant/validation.py            172     14     28      3    90%   122, 180, 210, 222-242
+----------------------------------------------------------------------------
+TOTAL                             2687    328    772    111    85%

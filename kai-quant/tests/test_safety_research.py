@@ -40,12 +40,41 @@ def test_ibkr_guard_rejects_wrong_environment(monkeypatch, target, accounts, env
         g.verify_paper_environment(target, accounts)
 
 
+PAPER_ADAPTER = ROOT / "kai_quant" / "broker" / "ibkr_paper.py"
+
+
 def test_no_live_order_paths_in_code():
-    src = "\n".join(p.read_text() for p in (ROOT / "kai_quant").rglob("*.py"))
+    """Orderversand existiert nur im IBKR-PAPER-Adapter (nach Nutzerfreigabe 2026-12-03), sonst nirgends."""
+    others = "\n".join(p.read_text() for p in (ROOT / "kai_quant").rglob("*.py") if p != PAPER_ADAPTER)
     for forbidden in ["placeOrder", "place_order", "submit_order", "api.alpaca.markets", "ibkr.com/v1/api",
-                      "TradingClient(", "IB().connect", "paper=False"]:
-        assert forbidden not in src, forbidden
+                      "TradingClient(", "IB().connect", "paper=False", "import ib_async", "ib_insync"]:
+        assert forbidden not in others, forbidden
+    adapter = PAPER_ADAPTER.read_text()
+    for forbidden in ["api.alpaca.markets", "ibkr.com/v1/api", "paper=False", "7496", "4001", "MarketOrder"]:
+        assert forbidden not in adapter, forbidden
+    assert adapter.count("placeOrder(") == 1                  # genau eine Versandstelle
     assert not any(hasattr(g, n) for n in ("place_order", "connect", "submit"))
+
+
+def test_every_order_path_checks_paper_first():
+    """Jede Methode, die zur Versandstelle führt, ruft als ERSTES self._assert_paper() auf."""
+    import ast
+    tree = ast.parse(PAPER_ADAPTER.read_text())
+    cls = next(n for n in tree.body if isinstance(n, ast.ClassDef) and n.name == "IBKRPaperBroker")
+    methods = {f.name: f for f in cls.body if isinstance(f, ast.FunctionDef)}
+
+    def calls(fn):
+        return {c.func.attr for c in ast.walk(fn) if isinstance(c, ast.Call) and isinstance(c.func, ast.Attribute)}
+
+    senders = {n for n, f in methods.items() if "placeOrder" in calls(f)}
+    assert senders == {"_send"}
+    callers = {n for n, f in methods.items() if "_send" in calls(f)}
+    assert callers == {"submit", "submit_stop"}
+    for name in callers:
+        first = methods[name].body[0]
+        if isinstance(first, ast.Expr) and isinstance(first.value, ast.Constant):   # Docstring überspringen
+            first = methods[name].body[1]
+        assert isinstance(first, ast.Expr) and first.value.func.attr == "_assert_paper", name
 
 
 def test_no_secrets_committed():

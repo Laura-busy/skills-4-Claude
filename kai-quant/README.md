@@ -51,6 +51,13 @@ Das Dashboard ist auf dem Handy lesbar (Menü über `>>` oben links).
 
 ---
 
+**IBKR-Paper-Konto** (optional, Anleitung `IBKR_PAPER.md`):
+
+```bash
+./start.sh --ibkr ibkr-check --symbols IWM            # nur lesen, keine Orders
+./start.sh --ibkr ibkr-paper --symbols IWM --capital 300 --hours 48 --once --confirm
+```
+
 ## Was die Anwendung tut
 
 | Modul | Umsetzung |
@@ -97,7 +104,7 @@ Das Dashboard ist auf dem Handy lesbar (Menü über `>>` oben links).
 | KAI QUANT, Python-Pakete (Open Source) | CHF 0 |
 | Mitgelieferte historische Daten | CHF 0 |
 | Betrieb lokal | CHF 0 (eigener Computer) |
-| IBKR-Konto / Paper-Konto | **nicht genutzt** – IBKR verlangt für ein reguläres Paper-Konto ggf. ein finanziertes Konto |
+| IBKR-Paper-Konto (optional, `IBKR_PAPER.md`) | CHF 0 – virtuelles Geld; historische Marktdaten können eine Berechtigung erfordern (kein automatisches Abo) |
 | Echtzeit-Marktdaten | **nicht genutzt** – kostenpflichtig, laut Spezifikation ggf. USD 500 Eigenkapital + Abo |
 | KI-API (Claude) | **nicht genutzt** – verbrauchsabhängig |
 | Cloud-Hosting | **nicht genutzt** |
@@ -109,9 +116,10 @@ Roundtrip (Kauf + Verkauf) bei CHF 187 Orderwert: **CHF 0.86 (0.46 %)**, bei CHF
 ## Sicherheit
 
 * `PAPER_ONLY = True`, kein Live-Order-Code im Projekt (per Test geprüft), kein Hebel, keine Shorts.
-* IBKR: nur eine **Fail-closed-Prüfung** (`kai_quant/ibkr_guard.py`). Sie akzeptiert nur localhost, Paper-Ports
-  (7497/4002), Konten mit Präfix `DU`/`DF` und eine ausdrückliche Freigabe. Ein Order-Adapter ist **nicht**
-  implementiert.
+* IBKR: **nur Paper-Konto** (`kai_quant/broker/ibkr_paper.py`, Anleitung `IBKR_PAPER.md`). Akzeptiert nur localhost,
+  Paper-Ports (7497/4002), Konten mit Präfix `DU`/`DF` und `KAI_IBKR_PAPER_APPROVED=yes`. Die Prüfung läuft vor und nach
+  dem Verbinden und vor **jeder** Order. Harte Obergrenze USD 500 pro Order, nur ganze Stück, nur Limit- und
+  Stopp-Orders, Duplikatschutz. Es gibt keinen Live-Pfad (per Strukturtest geprüft).
 * Keine Schlüssel im Code; `.env.example` ohne Werte.
 * LLM/Claude ist nicht Teil der Laufzeit. Alle Signale und Limits sind deterministisch.
 * Stopps und Verlustlimits sind **keine Garantie**. Bei Kurslücken wird zum schlechteren Eröffnungskurs
@@ -134,8 +142,11 @@ Roundtrip (Kauf + Verkauf) bei CHF 187 Orderwert: **CHF 0.86 (0.46 %)**, bei CHF
 ```
 kai_quant/        Anwendung (Daten, Strategien, Validierung, Risk Gate, Session, Bericht, Audit)
 app/dashboard.py  Streamlit-Dashboard
-tests/            142 automatisierte Tests (Teststrategie: TEST_STRATEGY.md)
-ARCHITECTURE.md   Ist-Architektur und Zielentwurf IBKR-Paper-Anbindung
+kai_quant/broker/ Broker-Schnittstelle: SimBroker (Standard), IBKRPaperBroker (nur Paper)
+tests/            196 automatisierte Tests (Teststrategie: TEST_STRATEGY.md)
+ARCHITECTURE.md   Architektur inkl. IBKR-Paper-Anbindung
+IBKR_PAPER.md     Anleitung IBKR-Paper-Konto (ibkr-check, ibkr-paper)
+requirements-ibkr.lock  optionales Lock mit ib_async 2.1.0 (Hashes)
 data/lean_sample/ reale historische Daten + Herkunft + SHA256
 data/financedatabase/ ETF-Stammdaten (FinanceDatabase, MIT) + Herkunft + SHA256
 reports/          Validierungsergebnisse, Audit, Testlogs

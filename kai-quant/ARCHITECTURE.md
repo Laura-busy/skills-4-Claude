@@ -1,8 +1,8 @@
 # Architektur KAI QUANT
 
-Stand 2026-12-03, Version 0.2.1. Teil A beschreibt den **Ist-Zustand** (umgesetzt und getestet). Teil B beschreibt die
-**Zielarchitektur** für eine spätere IBKR-Paper-Anbindung. Teil B ist ein Entwurf und nicht umgesetzt. Er braucht Ihre
-separate Freigabe (spec/CLAUDE.md, spec/IBKR.md).
+Stand 2026-12-03, Version 0.3.0. Teil A beschreibt die historische Simulation. Teil B beschreibt die IBKR-Paper-Anbindung.
+Teil B ist seit 0.3.0 nach Ihrer Freigabe („Papierkonto steht bereit“) **umgesetzt** und gegen einen nachgebauten IB-Client
+getestet. Gegen ein echtes TWS ist sie noch **nicht** verifiziert.
 
 ---
 
@@ -138,16 +138,20 @@ gemeinsamen Prozesszustand und keine offenen Ports.
 
 ---
 
-## Teil B – Zielarchitektur: IBKR-Paper-Anbindung (Entwurf, nicht umgesetzt)
+## Teil B – IBKR-Paper-Anbindung (umgesetzt in 0.3.0)
 
 ### 7. Ziel und Grenzen
 
 - **Ziel:** Dieselbe Session-Engine soll statt gegen den lokalen Simulator gegen ein **IBKR-Paper-Konto** (DU…/DF…) laufen
   können. Damit lassen sich echte Orderbestätigungen, Teilausführungen und Ablehnungen beobachten.
 - **Nicht Ziel:** Live-Handel, Margin, Shorts, Cloud-Betrieb, kostenpflichtige Marktdaten. Für all das gibt es im Code
-  keinen Pfad. `test_no_live_order_paths_in_code` sucht nach solchen Pfaden und muss weiterhin bestehen.
+  keinen Pfad. `test_no_live_order_paths_in_code` erlaubt Orderversand nur in `broker/ibkr_paper.py` und dort genau
+  einmal. `test_every_order_path_checks_paper_first` belegt per Syntaxbaum, dass jeder Weg dorthin zuerst
+  `_assert_paper()` aufruft.
+- **Dateien:** `kai_quant/broker/{base,sim,ibkr_paper}.py`, `kai_quant/broker_session.py`, `kai_quant/ibkr_cli.py`,
+  Tests in `tests/test_broker.py` mit `tests/fake_ib.py`.
 
-### 8. Entwurf: Broker-Port (Ports & Adapters)
+### 8. Broker-Port (Ports & Adapters)
 
 ```
                          ┌─────────────────────────────┐
@@ -170,17 +174,21 @@ gemeinsamen Prozesszustand und keine offenen Ports.
 ```
 
 ```python
-class BrokerPort(Protocol):
-    def environment(self) -> BrokerEnv: ...                  # Konten, Port, Paper-Status -> ibkr_guard
-    def submit(self, order: OrderIntent) -> str: ...         # client_order_id rein, Broker-ID raus; idempotent
+class BrokerPort(Protocol):                                   # kai_quant/broker/base.py
+    def submit(self, intent: OrderIntent) -> OrderUpdate: ...  # idempotent über client_order_id (= IBKR orderRef)
+    def poll(self, client_order_id: str) -> OrderUpdate: ...
     def cancel(self, client_order_id: str) -> None: ...
-    def open_orders(self) -> list[OrderState]: ...
     def positions(self) -> dict[str, float]: ...
-    def cash(self) -> CashState: ...                         # settled / unsettled getrennt (T+1)
-    def events(self) -> Iterator[BrokerEvent]: ...           # Fill, Teilfill, Reject, Disconnect, Heartbeat
+    def open_order_refs(self) -> set[str]: ...
+    def executed_refs(self) -> dict[str, float]: ...
+# IBKRPaperBroker zusätzlich: connect(), heartbeat(), wait(), submit_stop(), daily_bars()
 ```
 
-### 9. Zustandsmaschine einer Order (Ziel)
+Die historische `SessionEngine` (Teil A) bucht über `SimBroker`. Die zyklische `BrokerSession` arbeitet mit jedem
+Broker (`IBKRPaperBroker` oder `SimBroker` für einen Trockenlauf) und führt ein eigenes Teil-Ledger für das virtuelle
+Kapital. Das Paper-Konto dient nur der Ausführung.
+
+### 9. Zustandsmaschine einer Order
 
 ```
  INTENT ──Risk Gate ok──► PENDING_SUBMIT ──ack──► SUBMITTED ──teilweise──► PARTIAL ──rest──► FILLED
@@ -193,17 +201,20 @@ class BrokerPort(Protocol):
 Engine gleicht zuerst über `open_orders()` und `positions()` ab. Grundsatz: lieber eine verpasste Chance als eine
 Doppelorder.
 
-### 10. Zuverlässigkeit
+### 10. Zuverlässigkeit (umgesetzt)
 
-| Thema | Entwurf |
-|---|---|
-| Heartbeat | alle 10 s. Nach 3 Ausfällen Zustand `HALTED_CONNECTION` und keine Orders |
-| Reconnect | exponentielles Backoff (1, 2, 4 … 60 s). Nach Reconnect **immer** zuerst `ibkr_guard` und Reconcile, dann `RUNNING` |
-| Reconcile | Broker-Positionen und Cash gegen Ledger. Bei Abweichung `HALTED_RECONCILE`, Meldung im UI, keine automatische Korrektur |
-| Duplikate | `client_order_id` wird als `orderRef` an IBKR mitgegeben. Vor jedem Submit wird bei `open_orders()` und den Ausführungen des Tages nach dieser ID gesucht |
-| Kontowechsel | ändert sich die Konto-ID während der Session: sofort `HALTED_EMERGENCY` |
-| Marktdaten | nur verzögerte oder kostenlose Daten nach Prüfung. Signale nur auf Tagesbasis, keine Intraday-Signale mit verzögerten Daten |
-| Not-Aus | wie heute. Zusätzlich werden offene Paper-Orders storniert und Positionen glattgestellt, alles protokolliert |
+| Thema | Umsetzung | Test |
+|---|---|---|
+| Paper-Prüfung | vor dem Verbinden (Port, Host, Freigabe, Konto), nach dem Verbinden (gemeldete Konten), vor **jeder** Order | `test_connect_*`, `test_account_switch_*` |
+| Heartbeat | jeder Zyklus (`reqCurrentTime`). Fehler → `HALTED_CONNECTION`, keine Orders | `test_connection_loss_halts_then_resume` |
+| Reconnect | bewusst **kein** automatisches Wiederverbinden. Neustart mit `--resume` durchläuft alle Prüfungen erneut | ebd. |
+| Reconcile | offene Orders, Schutzstopps und Bestand (Universum) gegen Ledger. Abweichung → `HALTED_RECONCILE`, keine automatische Korrektur | `test_unknown_order_halts_for_reconcile`, `test_foreign_position_*` |
+| Duplikate | `orderRef` = client_order_id. Vor dem Senden Suche in Trades und Ausführungen. Gebuchte `execId`s werden gespeichert | `test_duplicate_client_order_id_*`, `test_restart_does_not_double_*` |
+| Kontowechsel | Paper-Prüfung vor jeder Order schlägt fehl → `HALTED_BROKER_GUARD` | `test_account_switch_mid_session_halts` |
+| Marktdaten | Tagesbars von IBKR mit Herkunft. Unvollständiger heutiger Bar wird verworfen. Letzter Bar ≠ Vortag → keine Order | `test_stale_daily_data_blocks_orders`, `test_incomplete_bar_*` |
+| Schutzstopp | GTC-Stopp beim Broker nach jedem Kauf. Nicht platzierbar → `HALTED_RISK` + Glattstellung | `test_session_buys_once_and_places_broker_stop`, `test_stop_gap_*` |
+| Not-Aus | Stopp stornieren, verkaufen, `HALTED_EMERGENCY_DONE` | `test_kill_switch_cancels_stop_and_flattens` |
+| Harte Schranken | USD 500 pro Order, ganze Stück, freigegebene Symbole, Limit +0.5 % | `test_adapter_hard_limits_block_before_sending` |
 
 ### 11. Beobachtung
 
@@ -241,12 +252,12 @@ Ziel: Bei einem Ausfall wird gestoppt, nicht übernommen.
 4. **Mehr als 1 Position:** Risikobudget pro Platz aufteilen ist bereits umgesetzt. Dazu kommen Korrelationsgrenzen.
 5. **LEAN erneut prüfen,** sobald dotnet oder Docker verfügbar sind und CI-Status je SHA belegt werden kann.
 
-## 15. Nächste Schritte zur IBKR-Paper-Anbindung (je mit Freigabe)
+## 15. Umsetzungsstand IBKR-Paper-Anbindung
 
-| # | Schritt | Freigabe nötig |
+| # | Schritt | Stand |
 |---|---|---|
-| 1 | `BrokerPort` einführen, `SimBroker` aus `session.py` herauslösen (reines Refactoring, alle Tests müssen grün bleiben) | nein |
-| 2 | `ReplayBroker` und Tests für UNKNOWN, Teilfill, Reject, Disconnect und Reconcile | nein |
-| 3 | IBKR-Bibliothek durch das Repository-Gate | nein (nur Prüfung) |
-| 4 | `IBKRPaperBroker` gegen ein **Paper**-Konto mit `KAI_IBKR_PAPER_APPROVED=yes` | **ja**: Brokerzugang |
-| 5 | Marktdaten-Abo | **ja**: kostenpflichtig |
+| 1 | Broker-Port, `SimBroker` aus `session.py` herausgelöst | ✅ 0.3.0, alle bisherigen Tests unverändert grün |
+| 2 | Tests für UNKNOWN, Teilfill, Reject, Disconnect, Reconcile (nachgebauter IB-Client statt ReplayBroker) | ✅ 53 Tests in `tests/test_broker.py` |
+| 3 | IBKR-Bibliothek durch das Repository-Gate | ✅ ib_async 2.1.0 (BSD-2), optionales Lock. Upstream-Tests nicht ausgeführt (siehe REPO_AUDIT.md) |
+| 4 | `IBKRPaperBroker` gegen Ihr Paper-Konto | ✅ umgesetzt. ⏳ **erster echter Lauf auf Ihrem Rechner** (`ibkr-check`, dann `ibkr-paper --once`) |
+| 5 | Marktdaten-Abo | ⛔ nur mit Ihrer Freigabe (kostenpflichtig) |

@@ -8,8 +8,8 @@ Umgebung: Linux-Container, Python 3.13.18, Installation ausschliesslich aus `req
 
 | Prüfung | Befehl | Exit | Ergebnis |
 |---|---|---|---|
-| Projekt-Testsuite | `python -m pytest -v` | **0** | **142 passed** (22.3 s) – `reports/logs/pytest_full.log` |
-| Installation aus Lockfile + Tests, saubere Kopie | `./start.sh --test` | **0** | 142 passed – `reports/logs/start_sh_test.log` |
+| Projekt-Testsuite | `python -m pytest -v` | **0** | **196 passed** (23.9 s) – `reports/logs/pytest_full.log` |
+| Installation aus Lockfile + Tests, saubere Kopie | `./start.sh --test` | **0** | 196 passed – `reports/logs/start_sh_test.log` |
 | Dashboard-Start über Startskript | `./start.sh` → `GET /_stcore/health` | – | `ok` / HTTP 200 (inkl. automatischer Erstvalidierung) |
 | Browser-Smoke-Test (Chromium/Playwright) | 5 Ansichten Desktop + iPhone 13, Session über UI gestartet | – | 0 Exceptions, 0 JS-Fehler |
 | Upstream backtesting.py 0.6.6 (wie CI, mit `[test]`) | `python -m backtesting.test` | **0** | 80 Tests OK |
@@ -20,7 +20,7 @@ Umgebung: Linux-Container, Python 3.13.18, Installation ausschliesslich aus `req
 | CLI-Läufe | `health`, `validate`, `demo`, `signals`, `session` (3 Szenarien) | alle **0** | siehe Abschnitt 4 |
 | Windows-Startskript `start.bat` | – | – | **nicht getestet** (kein Windows verfügbar) |
 
-## 2. Abdeckung der Abnahmekriterien durch Tests (142 Tests)
+## 2. Abdeckung der Abnahmekriterien durch Tests (196 Tests)
 
 | Bereich | Tests (Datei) |
 |---|---|
@@ -50,6 +50,9 @@ Umgebung: Linux-Container, Python 3.13.18, Installation ausschliesslich aus `req
 | Dashboard: alle 11 Seiten rendern, Session über Formular, Bestätigungspflicht, ETF-Suche CHF/SIX | `test_dashboard.py` (15) |
 | ETF-Stammdaten: SHA256-Prüfung, manipulierte/fehlende Datei abgelehnt, Watchlist-Symbole, unbekanntes Symbol nicht erfunden, CHF/SIX-Filter, delistete ETFs ausgeschlossen, ISIN-Suche, Fremdtext bereinigt | `test_etf_meta.py` (12) |
 | Abdeckungslücken geschlossen: alle Konfigurations-Sperren, Manipulation des Build-Flags, ungültige Preise, Mindestorder, Verkauf bei geschlossenem Markt, fremder IBKR-Host, Duplikate/Sprünge, T+1 übers Wochenende, eigene CSV nur mit Herkunft (Rollback), Auto-Selektor ohne Validierung handelt nicht, Symbol ohne Tagesdaten | `test_coverage_gaps.py` (29) – Branch-Coverage 82 % → 85 %, siehe `TEST_STRATEGY.md` |
+| **IBKR-Paper-Adapter** gegen nachgebauten IB-Client: nur Paper (Freigabe, Ports, Host, Konto vor und nach dem Verbinden), Kontowechsel, Build-Flag, readonly, harte Schranken (USD 500, ganze Stück, Universum), Duplikate, Ablehnung, Senden mit Fehler, keine Antwort, Teilausführung, Heartbeat, Datenherkunft | `test_broker.py` |
+| **Broker-Session**: Kauf + Schutzstopp beim Broker, Gap unter Stopp (Verlust > Budget), unklare Order → HALTED_RECONCILE, fremde Position → Halt, veraltete Daten, heutiger Teilbar verworfen, Verbindungsabbruch + Fortsetzen, Neustart ohne Doppelorder/Doppelbuchung, Not-Aus, Marktschluss, Zeitlimit, Pause, Stopp in TWS storniert/abgelehnt, FLAT-Signal, Teilausführung + Storno | `test_broker.py` (53 inkl. CLI) |
+| Strukturtest: Orderversand nur im Paper-Adapter, genau eine Stelle, jeder Weg ruft zuerst `_assert_paper()` | `test_no_live_order_paths_in_code`, `test_every_order_path_checks_paper_first` |
 
 ## 3. Während der Entwicklung gefundene und behobene Fehler
 

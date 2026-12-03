@@ -7,6 +7,11 @@
   signals     Aktuelle (= letzter Datenstand) Signale aller Strategien
   audit       Repository-/Dependency-Audit (Netzwerk nötig, keine Upgrades)
   kill        Not-Aus setzen (Datei KILL_SWITCH) ;  unkill  entfernen
+
+IBKR-Paper (nur mit TWS/IB Gateway im PAPER-Modus auf diesem Rechner, siehe IBKR_PAPER.md):
+  ibkr-check  Nur lesen: Verbindung, Paper-Prüfung, Konten, Bestände, Datenverfügbarkeit. Keine Orders.
+  ibkr-paper  Paper-Session gegen das Paper-Konto: --symbols IWM --capital 300 --hours 48 --confirm
+              (--once: nur ein Zyklus; --resume <ID>: Session fortsetzen; --interval Minuten)
 """
 from __future__ import annotations
 
@@ -19,14 +24,23 @@ from . import config as C
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="kai_quant", description="KAI QUANT – PAPER ONLY")
-    ap.add_argument("cmd", choices=["health", "validate", "demo", "session", "signals", "audit", "kill", "unkill"])
+    ap.add_argument("cmd", choices=["health", "validate", "demo", "session", "signals", "audit", "kill", "unkill",
+                                    "ibkr-check", "ibkr-paper"])
     ap.add_argument("--start", default="2020-02-14")
     ap.add_argument("--days", type=float, default=7)
     ap.add_argument("--symbols", default="SPY,IWM")
     ap.add_argument("--capital", type=float, default=300.0)
     ap.add_argument("--strategy", default="auto")
+    ap.add_argument("--hours", type=float, default=48.0)
+    ap.add_argument("--interval", type=float, default=5.0, help="Minuten zwischen Zyklen (ibkr-paper)")
+    ap.add_argument("--once", action="store_true")
+    ap.add_argument("--resume", default=None)
+    ap.add_argument("--confirm", action="store_true", help="Parameter bestätigt (Pflicht für ibkr-paper)")
     a = ap.parse_args(argv)
     print("*** KAI QUANT – PAPER ONLY – keine Echtgeldorders ***", file=sys.stderr)
+    if a.cmd in ("ibkr-check", "ibkr-paper"):
+        from .ibkr_cli import run
+        return run(a)
     from . import pipeline as P
     if a.cmd == "health":
         _, h = P.load_universe()

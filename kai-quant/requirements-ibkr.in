@@ -1,0 +1,4 @@
+# Optionale IBKR-Paper-Anbindung (nur nach Nutzerfreigabe). Enthält alle Basis-Abhängigkeiten + ib_async.
+# ib_async 2.1.0 (BSD-2, 2025-12-08) geprüft, siehe REPO_AUDIT.md. 2.2.0/3.0.0 (2026-12-02) in Quarantäne.
+-r requirements.in
+ib_async==2.1.0
