@@ -1,6 +1,6 @@
 [project]
 name = "kai-quant"
-version = "0.1.0"
+version = "0.2.0"
 description = "KAI QUANT – private Research- und Paper-Trading-Simulation (PAPER ONLY)"
 requires-python = ">=3.12"
 readme = "README.md"

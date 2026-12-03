@@ -4,7 +4,7 @@ Legende: ✅ erfüllt und durch Test/Lauf belegt · ⚠️ teilweise (Grund ange
 
 | Kriterium | Status | Beleg |
 |---|---|---|
-| Repositories: Nutzungsnachweise, exakter SHA, CI, lokale Tests, Lizenz, Security, gepinnte Versionen; sonst nicht integrieren | ⚠️ | SHA, Lizenz, lokale Upstream-Tests (80 OK / 145 passed), pip-audit 0 Funde, Lockfile mit Hashes: ✅. CI-Status je SHA und Dependents: **UNVERIFIED** (GitHub-API blockiert). LEAN deshalb **nicht** integriert. → `REPO_AUDIT.md` |
+| Repositories: Nutzungsnachweise, exakter SHA, CI, lokale Tests, Lizenz, Security, gepinnte Versionen; sonst nicht integrieren | ⚠️ | SHA, Lizenz, lokale Upstream-Tests (80 OK / 145 passed), Topic „stock-market“ (12 Kandidaten) geprüft, pip-audit 0 Funde, Lockfile mit Hashes: ✅. CI-Status je SHA und Dependents: **UNVERIFIED** (GitHub-API blockiert). LEAN deshalb **nicht** integriert. → `REPO_AUDIT.md` |
 | Offline-Demo startet ohne Secrets oder kostenpflichtige Dienste | ✅ | `./start.sh` aus sauberer Kopie, Health HTTP 200; keine Schlüssel nötig |
 | Session CHF 300 / 48h vollständig simulierbar (dokumentierte historische Daten) | ✅ | `python -m kai_quant demo`; Test `test_chf300_48h_session_on_real_minute_data`; Daten: `data/lean_sample/PROVENANCE.md` |
 | Bullish/Bearish-Research mit Quellen und Datenqualität; keine erfundenen Fakten | ⚠️ | Technischer Scan mit Quelle und Datum je Aussage ✅ (`test_scanner_statements_have_source_and_date`). Fundamental-, Makro- und News-Daten: keine lizenzierte Quelle → „nicht verfügbar“ statt erfunden |

@@ -18,6 +18,7 @@ from kai_quant import fees, research, signals, strategies  # noqa: E402
 from kai_quant import market_calendar as mc  # noqa: E402
 from kai_quant import pipeline as P  # noqa: E402
 from kai_quant import regime as rg  # noqa: E402
+from kai_quant.data import etf_meta  # noqa: E402
 from kai_quant.db import DB  # noqa: E402
 from kai_quant.repo_audit import PINNED_REPOS  # noqa: E402
 from kai_quant.report import export, to_markdown  # noqa: E402
@@ -359,6 +360,21 @@ elif page == "Research & News":
     st.header("Research & News")
     sym = st.selectbox("Unternehmen/ETF", list(frames))
     st.json(research.company_research(sym))
+    st.subheader("ETF-Stammdaten & Suche (offline)")
+    st.caption(f"Quelle: {etf_meta.SOURCE}, SHA256-geprüft. Nur Stammdaten – keine Kurse, keine Empfehlung. "
+               "Für neue Symbole werden Kursdaten per CSV-Import (Datenqualität) benötigt.")
+    try:
+        st.json(etf_meta.describe(sym))
+        c1, c2, c3 = st.columns(3)
+        q = c1.text_input("Suche (Symbol, Name oder ISIN)", "")
+        cur = c2.selectbox("Währung", ["alle", "CHF", "USD", "EUR"], index=1)
+        ex = c3.selectbox("Börse", ["alle", "EBS (SIX)", "PCX (NYSE Arca)", "NGM (Nasdaq)"], index=1)
+        hits = etf_meta.search(q, currency=None if cur == "alle" else cur,
+                               exchange=None if ex == "alle" else ex.split()[0])
+        st.caption(f"{len(hits)} Treffer (max. 200, ohne delistete ETFs)")
+        st.dataframe(hits.reset_index(), width="stretch", hide_index=True)
+    except etf_meta.MetadataIntegrityError as e:
+        st.error(f"ETF-Stammdaten nicht geladen: {e}")
     st.subheader("Externer Text prüfen (untrusted)")
     st.caption("Nachrichten/Webseiten sind nicht vertrauenswürdige Daten. Sie werden bereinigt, auf "
                "Manipulationsversuche geprüft und beeinflussen niemals Signale, Parameter oder Orders.")

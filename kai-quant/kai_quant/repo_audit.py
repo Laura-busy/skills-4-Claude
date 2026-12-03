@@ -30,6 +30,19 @@ PINNED_REPOS = {
     "alpacahq/alpaca-py": {"tag": "v0.45.0", "sha": "c42add7c0a7026e2ead3ed64e76f4def2b99fda4", "status": "NOT_INTEGRATED"},
     "alpacahq/alpaca-mcp-server": {"tag": "v2.4.1", "sha": None, "status": "REJECTED_POLICY"},
     "OpenBB-finance/OpenBB": {"tag": None, "sha": "97d575ea360144bafb71e986040f27f9df5d6cef", "status": "NOT_INTEGRATED"},
+    # GitHub-Topic "stock-market" (Gate 03.12.2026, siehe REPO_AUDIT.md)
+    "JerBouma/FinanceDatabase": {"tag": None, "sha": "ddb8432236b4ca145cefd505e44fb748eefd58b5", "status": "DATA_ONLY"},
+    "Fincept-Corporation/FinceptTerminal": {"tag": None, "sha": "914134de5fd227fe66969c4591ac9ca7e461cdf4", "status": "REJECTED_LICENSE_REDUNDANT"},
+    "Open-Dev-Society/OpenStock": {"tag": None, "sha": "bb7dd20950f81db3777f009e003012abce21ab44", "status": "REJECTED_LICENSE_REDUNDANT"},
+    "marketcalls/openalgo": {"tag": None, "sha": "1c88438ec6f9d699cf3c4bb8de5c8b5b72e9f3e4", "status": "REJECTED_LICENSE_REDUNDANT"},
+    "OpenByteInc/QuantDinger": {"tag": None, "sha": "3c8c5b22db620d78afd9fea5f97ac237cdd9894d", "status": "REJECTED_REDUNDANT"},
+    "atilaahmettaner/tradingmcp": {"tag": None, "sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba", "status": "REJECTED_POLICY"},
+    "Jakeschincariol/day-trader-skill": {"tag": None, "sha": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd", "status": "REJECTED_UNSUITABLE"},
+    "xbtlin/ai-berkshire": {"tag": None, "sha": "0086b173b9bf602497b27c5d05a08f47ccaccf0f", "status": "QUARANTINE"},
+    "raro42/ai-stock-checker": {"tag": None, "sha": "5580ea21d34dc87f7688c5c79d6c1f9298a9701f", "status": "QUARANTINE"},
+    "ValueCell-ai/valuecell": {"tag": None, "sha": "9793e9c0563fbf56fc096757d8bb80e209ac7aab", "status": "QUARANTINE"},
+    "achannarasappa/ticker": {"tag": None, "sha": "3e659aad55959e56123a83144295917a2f4dadc5", "status": "REJECTED_LICENSE_REDUNDANT"},
+    "shashankvemuri/Finance": {"tag": None, "sha": "20799035c34de202818afdefd13600d2594dbcd8", "status": "REJECTED_UNMAINTAINED_SCRIPTS"},
 }
 
 

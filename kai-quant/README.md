@@ -65,7 +65,7 @@ Das Dashboard ist auf dem Handy lesbar (Menü über `>>` oben links).
 | Risk Gate | Paper-only, Cash-Konto, kein Hebel/Short, Positionsgrösse aus Verlustbudget, Gebührenbudget, Mindestorder, Fee-Optimizer, T+1-Abwicklung, Datenqualität, Marktöffnung |
 | Paper Execution & Ledger | SQLite, idempotente Orders, atomare Checkpoints (Neustart/Absturz-sicher), Stopp-Überwachung mit Gap-Logik, Verlustlimit, Pause, Not-Aus |
 | Bericht | Start-/Endkapital, realisierte/unrealisierte P&L, Gebühren, FX, Benchmark, Drawdown, Trades, abgelehnte Signale + Gründe, Datenlücken, Positionen; Export JSON/CSV/Markdown |
-| Research & News | externe Texte werden bereinigt und auf Manipulation geprüft und beeinflussen nie Orders; Fundamentaldaten: „nicht verfügbar“ statt erfundener Werte |
+| Research & News | ETF-Stammdaten und Suche (z. B. CHF-ETFs an der SIX, offline, ohne Kurse); externe Texte werden bereinigt und auf Manipulation geprüft und beeinflussen nie Orders; Fundamentaldaten: „nicht verfügbar“ statt erfundener Werte |
 | Datenqualität | NaN, ≤0-Preise, OHLC-Konsistenz, Lücken ggü. NYSE-Kalender, Sprünge, Veraltung → NO_SIGNAL; CSV-Import nur mit Herkunftsangabe |
 | Repository-Status | gepinnte Versionen/SHAs, wöchentlicher Audit ohne Auto-Upgrade |
 
@@ -134,8 +134,9 @@ Roundtrip (Kauf + Verkauf) bei CHF 187 Orderwert: **CHF 0.86 (0.46 %)**, bei CHF
 ```
 kai_quant/        Anwendung (Daten, Strategien, Validierung, Risk Gate, Session, Bericht, Audit)
 app/dashboard.py  Streamlit-Dashboard
-tests/            100 automatisierte Tests
+tests/            113 automatisierte Tests
 data/lean_sample/ reale historische Daten + Herkunft + SHA256
+data/financedatabase/ ETF-Stammdaten (FinanceDatabase, MIT) + Herkunft + SHA256
 reports/          Validierungsergebnisse, Audit, Testlogs
 spec/             ursprüngliche Projektspezifikation (CLAUDE.md, PRODUCT.md, IBKR.md, …)
 TEST_REPORT.md · REPO_AUDIT.md · ACCEPTANCE_STATUS.md · CHANGELOG.md

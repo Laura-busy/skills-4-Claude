@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0 – 2026-12-03
+
+### Neu
+- GitHub-Topic „stock-market“ durch das Repository-Gate geprüft (12 Kandidaten, siehe `REPO_AUDIT.md`).
+  1 als Datenquelle übernommen, 8 abgelehnt, 3 in Quarantäne.
+- ETF-Stammdaten offline aus FinanceDatabase (Commit `ddb8432236b4`, MIT), SHA256-geprüft
+  (`kai_quant/data/etf_meta.py`, `data/financedatabase/`): Suche nach Symbol, Name oder ISIN; Filter nach Währung
+  und Börse (z. B. CHF-ETFs an der SIX). Im Dashboard unter „Research & News“. Nur Stammdaten, keine Kurse.
+  Fremde Beschreibungstexte werden bereinigt und auf Manipulationsmuster geprüft.
+- Automatischer Audit überwacht jetzt 22 Repositories.
+- 113 automatisierte Tests (+13).
+
 ## 0.1.0 – 2026-12-03 (MVP, PAPER ONLY)
 
 ### Neu

@@ -1,26 +1,26 @@
 # Testbericht KAI QUANT – 03.12.2026
 
 Umgebung: Linux-Container, Python 3.13.18, Installation ausschliesslich aus `requirements.lock`
-(47 Pakete mit SHA256-Hashes). Alle Ausgaben stammen aus tatsächlichen Läufen. Die Logs liegen in
+(48 Pakete mit SHA256-Hashes). Alle Ausgaben stammen aus tatsächlichen Läufen. Die Logs liegen in
 `reports/logs/`.
 
 ## 1. Zusammenfassung
 
 | Prüfung | Befehl | Exit | Ergebnis |
 |---|---|---|---|
-| Projekt-Testsuite | `python -m pytest -v` | **0** | **100 passed** (23.8 s) – `reports/logs/pytest_full.log` |
-| Installation aus Lockfile + Tests, saubere Kopie | `./start.sh --test` | **0** | 100 passed – `reports/logs/start_sh_test.log` |
+| Projekt-Testsuite | `python -m pytest -v` | **0** | **113 passed** (21.2 s) – `reports/logs/pytest_full.log` |
+| Installation aus Lockfile + Tests, saubere Kopie | `./start.sh --test` | **0** | 113 passed – `reports/logs/start_sh_test.log` |
 | Dashboard-Start über Startskript | `./start.sh` → `GET /_stcore/health` | – | `ok` / HTTP 200 (inkl. automatischer Erstvalidierung) |
 | Browser-Smoke-Test (Chromium/Playwright) | 5 Ansichten Desktop + iPhone 13, Session über UI gestartet | – | 0 Exceptions, 0 JS-Fehler |
 | Upstream backtesting.py 0.6.6 (wie CI, mit `[test]`) | `python -m backtesting.test` | **0** | 80 Tests OK |
 | Upstream backtesting.py ohne Test-Extras | `python -m backtesting.test` | 1 | 4 Errors: fehlendes optionales `sambo` (3×), README nicht im Wheel (1×) – Umgebungsursache, kein Kernfehler |
 | Upstream exchange_calendars 4.13.4 (XNYS) | `pytest tests/test_xnys_calendar.py` | **0** | 145 passed |
 | Schwachstellen-Scan | `pip-audit==2.10.0 -r requirements.lock --require-hashes` | **0** | No known vulnerabilities found |
-| Repository-/Dependency-Audit | `python -m kai_quant audit` | **0** | 47 Pakete, 0 Schwachstellen, 10 Repos erreichbar, keine neuen Releases ggü. Pin |
+| Repository-/Dependency-Audit | `python -m kai_quant audit` | **0** | 48 Pakete, 0 Schwachstellen, 22 Repos erreichbar, keine neuen Releases ggü. Pin |
 | CLI-Läufe | `health`, `validate`, `demo`, `signals`, `session` (3 Szenarien) | alle **0** | siehe Abschnitt 4 |
 | Windows-Startskript `start.bat` | – | – | **nicht getestet** (kein Windows verfügbar) |
 
-## 2. Abdeckung der Abnahmekriterien durch Tests (100 Tests)
+## 2. Abdeckung der Abnahmekriterien durch Tests (113 Tests)
 
 | Bereich | Tests (Datei) |
 |---|---|
@@ -47,7 +47,8 @@ Umgebung: Linux-Container, Python 3.13.18, Installation ausschliesslich aus `req
 | **Falsche Kontoumgebung** (Live-Port, Nicht-DU-Konto, Remote-Host, 0.0.0.0, fehlende Freigabe, Broker meldet Live-Konto/keine Konten) | `test_ibkr_guard_*` (11) |
 | Keine Echtgeldwege im Code; keine Secrets; `.env.example` ohne Werte | `test_no_live_order_paths_in_code`, `test_no_secrets_committed` |
 | Prompt-Injection in externen Texten erkannt, kein Einfluss auf Orders; keine erfundenen Fundamentaldaten | `test_sanitizer_*`, `test_company_research_does_not_invent` |
-| Dashboard: alle 11 Seiten rendern, Session über Formular, Bestätigungspflicht | `test_dashboard.py` (14) |
+| Dashboard: alle 11 Seiten rendern, Session über Formular, Bestätigungspflicht, ETF-Suche CHF/SIX | `test_dashboard.py` (15) |
+| ETF-Stammdaten: SHA256-Prüfung, manipulierte/fehlende Datei abgelehnt, Watchlist-Symbole, unbekanntes Symbol nicht erfunden, CHF/SIX-Filter, delistete ETFs ausgeschlossen, ISIN-Suche, Fremdtext bereinigt | `test_etf_meta.py` (12) |
 
 ## 3. Während der Entwicklung gefundene und behobene Fehler
 

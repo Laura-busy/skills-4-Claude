@@ -130,6 +130,162 @@
         "latest_tag_sha": "dddc3b328284bb953b6e5468b167b39c78490001"
       },
       "new_release_available": false
+    },
+    "JerBouma/FinanceDatabase": {
+      "pinned": {
+        "tag": null,
+        "sha": "ddb8432236b4ca145cefd505e44fb748eefd58b5",
+        "status": "DATA_ONLY"
+      },
+      "remote": {
+        "head": "ddb8432236b4ca145cefd505e44fb748eefd58b5",
+        "latest_tag": "2.5.2",
+        "latest_tag_sha": "07e2db4def2d0b18e045bdc96ac43fd80a477960"
+      },
+      "new_release_available": false
+    },
+    "Fincept-Corporation/FinceptTerminal": {
+      "pinned": {
+        "tag": null,
+        "sha": "914134de5fd227fe66969c4591ac9ca7e461cdf4",
+        "status": "REJECTED_LICENSE_REDUNDANT"
+      },
+      "remote": {
+        "head": "914134de5fd227fe66969c4591ac9ca7e461cdf4",
+        "latest_tag": "v4.5.3",
+        "latest_tag_sha": "d434c1fffd187244fad6d0a27b65e439b815df8b"
+      },
+      "new_release_available": false
+    },
+    "Open-Dev-Society/OpenStock": {
+      "pinned": {
+        "tag": null,
+        "sha": "bb7dd20950f81db3777f009e003012abce21ab44",
+        "status": "REJECTED_LICENSE_REDUNDANT"
+      },
+      "remote": {
+        "head": "bb7dd20950f81db3777f009e003012abce21ab44",
+        "latest_tag": "v2026.11.22",
+        "latest_tag_sha": "62da391edb427a4326f060b89e2361bfe6575655"
+      },
+      "new_release_available": false
+    },
+    "marketcalls/openalgo": {
+      "pinned": {
+        "tag": null,
+        "sha": "1c88438ec6f9d699cf3c4bb8de5c8b5b72e9f3e4",
+        "status": "REJECTED_LICENSE_REDUNDANT"
+      },
+      "remote": {
+        "head": "1c88438ec6f9d699cf3c4bb8de5c8b5b72e9f3e4",
+        "latest_tag": null,
+        "latest_tag_sha": null
+      },
+      "new_release_available": false
+    },
+    "OpenByteInc/QuantDinger": {
+      "pinned": {
+        "tag": null,
+        "sha": "3c8c5b22db620d78afd9fea5f97ac237cdd9894d",
+        "status": "REJECTED_REDUNDANT"
+      },
+      "remote": {
+        "head": "3c8c5b22db620d78afd9fea5f97ac237cdd9894d",
+        "latest_tag": "v6.0.6",
+        "latest_tag_sha": "3c8c5b22db620d78afd9fea5f97ac237cdd9894d"
+      },
+      "new_release_available": false
+    },
+    "atilaahmettaner/tradingmcp": {
+      "pinned": {
+        "tag": null,
+        "sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+        "status": "REJECTED_POLICY"
+      },
+      "remote": {
+        "head": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+        "latest_tag": "v0.8.0",
+        "latest_tag_sha": "aba345503a193c4a59bdc50681b0f0141ed2c4f1"
+      },
+      "new_release_available": false
+    },
+    "Jakeschincariol/day-trader-skill": {
+      "pinned": {
+        "tag": null,
+        "sha": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+        "status": "REJECTED_UNSUITABLE"
+      },
+      "remote": {
+        "head": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+        "latest_tag": null,
+        "latest_tag_sha": null
+      },
+      "new_release_available": false
+    },
+    "xbtlin/ai-berkshire": {
+      "pinned": {
+        "tag": null,
+        "sha": "0086b173b9bf602497b27c5d05a08f47ccaccf0f",
+        "status": "QUARANTINE"
+      },
+      "remote": {
+        "head": "0086b173b9bf602497b27c5d05a08f47ccaccf0f",
+        "latest_tag": "v1.0.0",
+        "latest_tag_sha": "c53f3329fd91a8f4b2dc554baa157ca2e5a8c91c"
+      },
+      "new_release_available": false
+    },
+    "raro42/ai-stock-checker": {
+      "pinned": {
+        "tag": null,
+        "sha": "5580ea21d34dc87f7688c5c79d6c1f9298a9701f",
+        "status": "QUARANTINE"
+      },
+      "remote": {
+        "head": "5580ea21d34dc87f7688c5c79d6c1f9298a9701f",
+        "latest_tag": "v0.3.0",
+        "latest_tag_sha": "706f9f754cb7fc5cbc90c95371b17dcfa4509333"
+      },
+      "new_release_available": false
+    },
+    "ValueCell-ai/valuecell": {
+      "pinned": {
+        "tag": null,
+        "sha": "9793e9c0563fbf56fc096757d8bb80e209ac7aab",
+        "status": "QUARANTINE"
+      },
+      "remote": {
+        "head": "9793e9c0563fbf56fc096757d8bb80e209ac7aab",
+        "latest_tag": "v0.1.20",
+        "latest_tag_sha": "a012b384daa256ce2280033c20c923dbe9177e36"
+      },
+      "new_release_available": false
+    },
+    "achannarasappa/ticker": {
+      "pinned": {
+        "tag": null,
+        "sha": "3e659aad55959e56123a83144295917a2f4dadc5",
+        "status": "REJECTED_LICENSE_REDUNDANT"
+      },
+      "remote": {
+        "head": "3e659aad55959e56123a83144295917a2f4dadc5",
+        "latest_tag": "v5.3.0",
+        "latest_tag_sha": "312dc14f333e1fb12af05d2c3bc96198c400d7b9"
+      },
+      "new_release_available": false
+    },
+    "shashankvemuri/Finance": {
+      "pinned": {
+        "tag": null,
+        "sha": "20799035c34de202818afdefd13600d2594dbcd8",
+        "status": "REJECTED_UNMAINTAINED_SCRIPTS"
+      },
+      "remote": {
+        "head": "20799035c34de202818afdefd13600d2594dbcd8",
+        "latest_tag": null,
+        "latest_tag_sha": null
+      },
+      "new_release_available": false
     }
   },
   "packages": {
@@ -186,6 +342,13 @@
       "pinned": "8.5.1",
       "latest": "8.5.1",
       "latest_uploaded": "2026-11-06T17:36:59",
+      "vulnerabilities_in_pinned": [],
+      "error": null
+    },
+    "colorama": {
+      "pinned": "0.4.6",
+      "latest": "0.4.6",
+      "latest_uploaded": "2022-10-25T02:36:20",
       "vulnerabilities_in_pinned": [],
       "error": null
     },
@@ -465,7 +628,7 @@
   },
   "policy": "Keine automatischen Upgrades. Neue Versionen erst nach separatem Branch, Tests und Nutzerfreigabe (UPDATE.md).",
   "summary": {
-    "packages_checked": 47,
+    "packages_checked": 48,
     "packages_with_known_vulns": {},
     "repos_with_new_release": [],
     "repos_unreachable": []

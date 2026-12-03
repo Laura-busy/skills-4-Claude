@@ -7,7 +7,7 @@
 | Release, Tag, Commit-SHA | `git ls-remote --tags` / `HEAD` (anonymer Git-Zugriff), Klon des exakten Tags | ✅ belegt |
 | Lizenz | LICENSE-Datei im geklonten Repo (HEAD bzw. Tag), PyPI-Metadaten | ✅ belegt für alle Kandidaten der Tabelle |
 | Upstream-Tests | lokal ausgeführt auf exakt dem gepinnten Tag (Logs in `reports/logs/`) | ✅ für integrierte Pakete |
-| Bekannte Schwachstellen | `pip-audit 2.10.0` gegen PyPI/OSV für alle 47 gepinnten Pakete + PyPI-JSON `vulnerabilities` | ✅ 0 Funde |
+| Bekannte Schwachstellen | `pip-audit 2.10.0` gegen PyPI/OSV für alle 48 gepinnten Pakete + PyPI-JSON `vulnerabilities` | ✅ 0 Funde |
 | Archiviert?, CI-Status für exakten Commit, Security Advisories, Dependents („Used by“) | GitHub-API/Web | ❌ **in der Build-Umgebung blockiert** (api.github.com/github.com-Web: HTTP 403 durch Proxy). Daher **UNVERIFIED**. Ersatzweise wurden die Upstream-Tests lokal ausgeführt; das ist stärker als ein CI-Badge, ersetzt aber keinen Nutzungsnachweis. |
 | Aktivität | PyPI-Upload-Datum und Release-Anzahl | ✅ belegt |
 
@@ -29,7 +29,32 @@ Stars wurden nicht als Nutzungsnachweis verwendet.
 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | `v0.45.0` = `c42add7c…` | Apache-2.0 | nicht installiert | ❌ NICHT INTEGRIERT | Verfügbarkeit für Schweizer Wohnsitz unbestätigt; API-Schlüssel nötig; IBKR ist Primärbroker. |
 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | `v2.4.1` | MIT | nicht installiert | ❌ ABGELEHNT (Policy) | PRODUCT.md: keine Orderausführung über MCP. |
 | [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB) | HEAD `97d575ea…`, PyPI `openbb 5.0.0` | Apache-2.0 (LICENSE geprüft) | nicht installiert | ❌ NICHT INTEGRIERT | Daten-Provider benötigen Schlüssel/Abos; Provider-Hosts in der Umgebung blockiert. Ohne lizenzierte Quelle meldet Company Research „nicht verfügbar“, statt Werte zu erfinden. |
-| QuantDinger, FinceptTerminal, TradingMCP, OpenStock, FinanceDatabase, OpenAlgo, Topic-Listen | – | – | – | 🔒 QUARANTÄNE | Nur Discovery, nicht geprüft. |
+| [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | `ddb8432236b4ca145cefd505e44fb748eefd58b5` (2026-11-29) | MIT | eigene Tests (12 + 1 UI), SHA256-Prüfung beim Laden | ✅ **NUR DATEN** (ETF-Stammdaten) | Siehe Abschnitt „GitHub-Topic stock-market“. |
+
+## GitHub-Topic „stock-market“ (Discovery-Quelle, Gate 03.12.2026)
+
+Quelle: https://github.com/topics/stock-market (8'714 Repos; die ersten 40 nach Sterne-Sortierung gesichtet). Stars
+sind **kein** Nutzungsnachweis. Geprüft wurden die 12 Kandidaten, die für KAI QUANT fachlich überhaupt in Frage
+kommen. Jeweils `git clone --no-checkout` des HEAD, Lizenzdatei, letzter Commit, Anzahl CI-Workflows und Testdateien.
+CI-Ergebnis je SHA und Dependents: **UNVERIFIED** (GitHub-API blockiert).
+
+| Repository | HEAD-SHA | Letzter Commit | Lizenz | CI-Workflows / Testdateien | Status | Begründung |
+|---|---|---|---|---|---|---|
+| JerBouma/FinanceDatabase | `ddb8432236b4` | 2026-11-29 | MIT | 5 / 46 | ✅ **NUR DATEN** | Einziger Kandidat mit echtem Zusatznutzen: 32'270 ETF-Stammdaten, davon 1'042 aktiv in CHF an der SIX. Genutzt wird **nur die gepinnte Datei** `compression/etfs.bz2` (SHA256 geprüft), nicht das PyPI-Paket, weil `financedatabase 2.5.2` die Daten zur Laufzeit ungepinnt vom `main`-Branch lädt und `financetoolkit` (FMP-API-Schlüssel) sowie `polars` nachzieht. Datenmängel: z. B. „Lyxor SPI“ als *Financials* kategorisiert; 23 % ohne ISIN. |
+| Fincept-Corporation/FinceptTerminal | `914134de5fd2` | 2026-11-19 | AGPL-3.0 | 8 / 261 | ❌ ABGELEHNT | Komplettes Terminal; redundant zu Dashboard/Research; zusätzliche AGPL-Pflichten. |
+| Open-Dev-Society/OpenStock | `bb7dd20950f8` | 2026-12-02 | AGPL-3.0 | 1 / 24 | ❌ ABGELEHNT | Web-App mit Finnhub-Schlüssel; redundant. |
+| marketcalls/openalgo | `1c88438ec6f9` | 2026-12-02 | AGPL-3.0 | 2 / 738 | ❌ ABGELEHNT | Orderausführungsplattform für indische Broker; nicht IBKR/Schweiz; Ausführungspfad verboten. |
+| OpenByteInc/QuantDinger | `3c8c5b22db62` | 2026-12-01 | Apache-2.0 | 8 / 476 | ❌ ABGELEHNT | Ganzes Trading-„Betriebssystem“ inkl. LLM-Agenten und Live-Ausführung; redundant und widerspricht „kein LLM ändert Parameter/Orders“. |
+| atilaahmettaner/tradingmcp | `c442b0dcff62` | 2026-12-02 | MIT | 4 / 18 | ❌ ABGELEHNT (Policy) | MCP-Server; Datenquellen in der Umgebung blockiert; keine Orders über MCP. |
+| Jakeschincariol/day-trader-skill | `3d0f4ef6986f` | 2026-10-20 | MIT | 0 / 54 | ❌ ABGELEHNT | Daytrading-Prompts; bei CHF 300 frisst die Mindestgebühr den Ertrag; kein CI. |
+| achannarasappa/ticker | `3e659aad5595` | 2026-06-28 | GPL-3.0 | 9 / 50 | ❌ ABGELEHNT | Terminal-Kursticker (Go), Live-Kurse von Yahoo (blockiert); redundant. |
+| shashankvemuri/Finance | `20799035c34d` | 2026-09-11 | MIT | 1 / 17 | ❌ ABGELEHNT | Lose Skriptsammlung ohne Versionierung. |
+| xbtlin/ai-berkshire | `0086b173b9bf` | 2026-12-03 | MIT | 0 / 6 | 🔒 QUARANTÄNE | LLM-Research-Prompts; kein CI; Ausgaben wären ungeprüfte Behauptungen. Neu prüfen, wenn ein Research-LLM freigegeben ist. |
+| raro42/ai-stock-checker | `5580ea21d34d` | 2026-12-03 | MIT | 0 / 182 | 🔒 QUARANTÄNE | Junges Projekt ohne CI; benötigt externe KI-/Daten-Schlüssel. |
+| ValueCell-ai/valuecell | `9793e9c0563f` | 2026-02-11 | Apache-2.0 | 4 / 40 | 🔒 QUARANTÄNE | Multi-Agent-Finanzplattform; seit 10 Monaten ohne Commit; benötigt LLM-Schlüssel. |
+
+Alle 12 sind in `repo_audit.PINNED_REPOS` erfasst und werden bei jedem `python -m kai_quant audit` auf neue
+Commits/Releases geprüft. Quarantäne bedeutet: nicht installiert, kein Code übernommen.
 
 ## Interactive Brokers – Prüfergebnis
 
@@ -52,6 +77,6 @@ eingesetzt. Die Strategie- und Risikologik ist engine-unabhängig. Der Weg zu LE
 ## Automatischer Audit
 
 `python -m kai_quant audit` (Code: `kai_quant/repo_audit.py`) prüft alle obigen Repos (HEAD und neuester Tag
-vs. gepinnt) und alle 47 Lock-Pakete (neueste Version, bekannte Schwachstellen der gepinnten Version).
-Letzter Lauf: `reports/repo_audit_2026-12-03.json`, Exit 0. Ergebnis: 47 Pakete geprüft, **0 bekannte
+vs. gepinnt) und alle 48 Lock-Pakete (neueste Version, bekannte Schwachstellen der gepinnten Version).
+Letzter Lauf: `reports/repo_audit_2026-12-03.json`, Exit 0. Ergebnis: 48 Pakete geprüft (inkl. `colorama`, nur Windows), 22 Repos, **0 bekannte
 Schwachstellen**, keine neuen Releases ggü. Pin, alle Repos erreichbar.

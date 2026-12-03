@@ -58,3 +58,13 @@ def test_paper_session_requires_confirmation(app):
     at.sidebar.radio[0].set_value("Paper Trading").run()
     submit(at)
     assert any("bestätigen" in e.value for e in at.error)
+
+
+def test_research_page_shows_chf_etfs(app):
+    at = app.run()
+    at.sidebar.radio[0].set_value("Research & News").run()
+    assert not at.exception
+    df = at.dataframe[0].value
+    assert len(df) > 0 and set(df["currency"]) == {"CHF"} and set(df["exchange"]) == {"EBS"}
+    [t for t in at.text_input if t.label.startswith("Suche")][0].input("SMI").run()
+    assert "CSSMI.SW" in set(at.dataframe[0].value["symbol"])
