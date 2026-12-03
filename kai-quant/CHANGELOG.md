@@ -3,6 +3,8 @@
 ## 0.2.1 – 2026-12-03
 
 ### Neu
+- `ARCHITECTURE.md`: Ist-Architektur (Komponenten, Datenfluss, Zustände, Speicher, Fehlerbehandlung) und Entwurf
+  der IBKR-Paper-Anbindung (Broker-Port, Order-Zustände, Reconnect und Abgleich), nicht umgesetzt.
 - `TEST_STRATEGY.md`: Testpyramide, Coverage-Ziele je Modul, Lücken, nächste Schritte.
 - `tests/test_coverage_gaps.py` (29 Tests): alle Sicherheitsprüfungen in `config.py`, `ibkr_guard.py` und
   `market_calendar.py` jetzt zu 100 % abgedeckt; Risk Gate 98 %. Gesamt-Branch-Coverage 82 % → 85 %.
